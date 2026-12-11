@@ -12,7 +12,7 @@ const Contact: React.FC = () => {
     const form = e.currentTarget;
     const formData = new FormData(form);
 
-    const response = await fetch('https://formsubmit.co/ajax/infinitygrowthtech@gmail.com', {
+    const response = await fetch('https://formsubmit.co/ajax/info@infinitygrowthtech.com', {
       method: "POST",
       headers: {
         'Content-Type': 'application/json',
