@@ -1,13 +1,11 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import { ProjectLogo } from '@/components/project-logo';
 import { ArrowUpRight } from 'lucide-react';
 import { portfolioProjects } from '@/lib/content';
 
-export const metadata: Metadata = {
-  title: 'Selected Work & Product Portfolio',
-  description: 'Explore client websites and first-party platforms developed by Infinity Growth Tech across pharmaceuticals, education, property and publishing.',
-};
+export const metadata: Metadata = pageMetadata('/work', "Website Development Portfolio & Client Projects", "Explore Lexus Biomedics, Vidya Infinity, Brick Infinity and EvoLeveX website and digital product projects.");
 
 export default function WorkPage() {
   return <div className="container-shell py-10 sm:py-8 sm:py-14 md:py-24">
