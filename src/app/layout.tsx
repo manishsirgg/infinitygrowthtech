@@ -8,7 +8,7 @@ import './globals.css';
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: 'Infinity Growth Tech | Digital Growth, AI & Technology Solutions', template: '%s | Infinity Growth Tech' },
+  title: { default: 'Infinity Growth Tech | Digital Marketing, Web Development & AI', template: '%s | Infinity Growth Tech' },
   description: site.description,
   applicationName: site.name,
   openGraph: { type: 'website', siteName: site.name, title: 'Infinity Growth Tech | Digital Growth, AI & Technology Solutions', description: site.description, url: '/', images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'Infinity Growth Tech logo' }] },
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     description: site.description,
     images: [{ url: '/opengraph-image', alt: 'Infinity Growth Tech logo' }],
   },
-  robots: { index: true, follow: true },
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 } },
 };
 
 export const viewport: Viewport = { themeColor: '#070a0d', width: 'device-width', initialScale: 1 };
