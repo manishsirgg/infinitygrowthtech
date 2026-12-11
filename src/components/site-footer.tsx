@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { SocialLinks } from '@/components/social-links';
 import { offices, site } from '@/lib/site';
 
 export function SiteFooter() {
@@ -12,6 +13,8 @@ export function SiteFooter() {
           <a className="hover:text-[#4ade80]" href={"tel:" + site.tel}>{site.phone} · Call / SMS</a>
           <a className="hover:text-[#4ade80]" href={site.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp us</a>
         </div>
+        <p className="mt-5 mb-2 font-semibold text-white">Follow us</p>
+        <SocialLinks className="flex flex-wrap gap-2" />
       </div>
       <div className="grid gap-4 sm:grid-cols-2">
         {offices.map(office => (
