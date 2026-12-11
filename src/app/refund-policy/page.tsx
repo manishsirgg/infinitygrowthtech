@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import { site } from '@/lib/site';
-export const metadata: Metadata = { title: "Cancellation & Refund Policy", description: "How cancellation, changes and refund requests are assessed for project and recurring services." };
+export const metadata: Metadata = pageMetadata('/refund-policy', "Cancellations & Refund Policy", "How cancellation, changes and refund requests are assessed for project and recurring services.");
 const sections = [
   {
     "title": "Before work begins",
