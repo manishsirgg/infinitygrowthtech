@@ -70,6 +70,7 @@ export default function CardClient() {
           </section>
         </div>
       </article>
+      <a href="/" className="mx-auto mt-6 block w-fit text-center text-sm text-[#90b29f] hover:text-[#35f979] hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#35f979]">Visit our full website</a>
     </div>
   );
 }
