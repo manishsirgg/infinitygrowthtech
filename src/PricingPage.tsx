@@ -55,7 +55,7 @@ const PricingCard: React.FC<PricingCardProps> = ({
       </ul>
     ) : null}
     <a
-      href="https://wa.me/918989601701"
+      href="https://wa.me/917828199500"
       className="mt-auto pt-6 block w-full rounded-xl border border-[#00E5A8]/40 bg-[#00E5A8]/10 px-4 py-2.5 text-center text-sm font-semibold text-[#00E5A8] transition-all hover:scale-[1.02] hover:bg-[#00E5A8]/20"
     >
       {ctaLabel}
@@ -81,7 +81,7 @@ const PricingPage: React.FC = () => {
             Complete Branding, Technology &amp; Marketing Systems to Scale Your Business
           </p>
           <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
-            <a href="https://wa.me/918989601701" className="w-full rounded-xl bg-[#00E5A8] px-7 py-3 text-center font-semibold text-black transition-transform hover:scale-[1.03] sm:w-auto">Get Started Today</a>
+            <a href="https://wa.me/917828199500" className="w-full rounded-xl bg-[#00E5A8] px-7 py-3 text-center font-semibold text-black transition-transform hover:scale-[1.03] sm:w-auto">Get Started Today</a>
             <a href="#branding" className="w-full rounded-xl border border-white/20 px-7 py-3 text-center font-semibold transition-transform hover:scale-[1.03] hover:border-[#00E5A8] sm:w-auto">View Packages</a>
           </div>
         </section>
@@ -167,7 +167,7 @@ const PricingPage: React.FC = () => {
           <h2 className="text-3xl font-bold md:text-4xl">Ready to Scale Your Business?</h2>
           <p className="mx-auto mt-3 max-w-2xl text-[#A1A1AA]">Priority onboarding closes soon. Secure your growth sprint now.</p>
           <div className="mt-7 flex flex-col justify-center gap-4 sm:flex-row">
-            <a href="https://wa.me/918989601701" className="w-full rounded-xl bg-[#00E5A8] px-7 py-3 text-center font-semibold text-black transition-transform hover:scale-[1.03] sm:w-auto">Get Started</a>
+            <a href="https://wa.me/917828199500" className="w-full rounded-xl bg-[#00E5A8] px-7 py-3 text-center font-semibold text-black transition-transform hover:scale-[1.03] sm:w-auto">Get Started</a>
             <a href="/?scrollTo=contact#contact" className="w-full rounded-xl border border-white/20 px-7 py-3 text-center font-semibold transition-transform hover:scale-[1.03] hover:border-[#3B82F6] sm:w-auto">Contact Now</a>
           </div>
         </section>

@@ -79,7 +79,7 @@ export const SERVICES: Service[] = [
 
 export const CONTACT: ContactInfo = {
   email: 'infinitygrowthtech@gmail.com',
-  phone: '+91 8989601701',
+  phone: '+91 7828199500',
   address: 'First Floor, E53/54, Sector 3, Noida, Uttar Pradesh, 201301'
 };
 

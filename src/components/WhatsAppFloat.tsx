@@ -4,7 +4,7 @@ import { MessageCircle } from 'lucide-react';
 const WhatsAppFloat: React.FC = () => {
   return (
     <a
-      href="https://wa.me/918989601701"
+      href="https://wa.me/917828199500"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat on WhatsApp"

@@ -82,8 +82,8 @@ const Contact: React.FC = () => {
                     {CONTACT.phone}
                   </a>
                   <div className="mt-2 flex flex-wrap gap-x-4 gap-y-2 text-sm">
-                    <a href="https://wa.me/918989601701" target="_blank" rel="noopener noreferrer" className="text-green-400 hover:text-green-300">WhatsApp</a>
-                    <a href="sms:+918989601701" className="text-green-400 hover:text-green-300">Send SMS</a>
+                    <a href="https://wa.me/917828199500" target="_blank" rel="noopener noreferrer" className="text-green-400 hover:text-green-300">WhatsApp</a>
+                    <a href="sms:+917828199500" className="text-green-400 hover:text-green-300">Send SMS</a>
                   </div>
                 </div>
               </div>

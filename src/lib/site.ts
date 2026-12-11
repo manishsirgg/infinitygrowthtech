@@ -5,9 +5,9 @@ export const site = {
   positioning: 'Digital Growth, AI & Technology Solutions',
   description: 'Infinity Growth Tech brings together website and software development, digital marketing, SEO, AEO/GEO, branding and intelligent automation for growing businesses.',
   email: 'infinitygrowthtech@gmail.com',
-  phone: '+91 8989601701',
-  tel: '+918989601701',
-  whatsapp: 'https://wa.me/918989601701',
+  phone: '+91 7828199500',
+  tel: '+917828199500',
+  whatsapp: 'https://wa.me/917828199500',
 } as const;
 
 export const offices = [
