@@ -1,12 +1,7 @@
 import type { Metadata } from 'next';
-import { site } from '@/lib/site';
+import { pageMetadata } from '@/lib/seo';
 import CardClient from './card-client';
 
-export const metadata: Metadata = {
-  title: 'Digital Visiting Card',
-  description: 'Connect with Infinity Growth Tech. Save our contact details and explore our digital growth services.',
-  alternates: { canonical: site.url + '/card' },
-  openGraph: { title: 'Infinity Growth Tech | Digital Visiting Card', description: site.tagline, url: site.url + '/card', images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'Infinity Growth Tech logo' }] },
-};
+export const metadata: Metadata = pageMetadata('/card', "Digital Visiting Card", "Save Infinity Growth Tech contact details, connect on WhatsApp and share our digital business card.");
 
 export default function Page() { return <CardClient />; }
