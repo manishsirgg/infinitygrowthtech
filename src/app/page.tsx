@@ -1,4 +1,9 @@
 import Link from 'next/link';
+import { pageMetadata, organizationGraph } from '@/lib/seo';
+import { JsonLd } from '@/components/json-ld';
+import { site } from '@/lib/site';
+
+export const metadata = pageMetadata('/', 'Digital Marketing, Web Development & AI Agency', site.description);
 import { ProjectLogo } from '@/components/project-logo';
 import {
   ArrowRight, ArrowUpRight, BookOpenText, Building2, Check, ChevronRight,
@@ -28,6 +33,7 @@ const steps = [
 export default function HomePage() {
   return (
     <>
+      <JsonLd data={organizationGraph} />
       <section className="hero-field relative overflow-hidden border-b border-white/10">
         <div className="container-shell grid items-center gap-12 py-10 sm:py-14 md:py-24 lg:grid-cols-[1.12fr_.88fr] lg:gap-16 lg:py-36">
           <div className="relative z-10">
@@ -36,7 +42,7 @@ export default function HomePage() {
               Build smarter.<br /><span className="gradient-text">Grow with purpose.</span>
             </h1>
             <p className="muted mt-7 max-w-2xl text-base leading-7 md:text-lg md:leading-8 md:text-xl">
-              From websites and software to social media, search visibility, branding and intelligent automation, we connect technology and marketing to help businesses build, market, optimise and scale.
+              Infinity Growth Tech is a digital marketing, website development and AI automation agency with offices in Indore and Noida. We help businesses across India improve their online presence through SEO, AEO, GEO, social media, branding, software development and connected business systems.
             </p>
             <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <Link href="/contact" className="button-primary">Discuss your project <ArrowUpRight size={18} aria-hidden="true" /></Link>
@@ -113,6 +119,15 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="container-shell py-10 md:py-16" aria-labelledby="quick-answers-heading">
+        <p className="eyebrow">Quick answers</p><h2 id="quick-answers-heading" className="mt-3 text-3xl font-bold">How can Infinity Growth Tech help your business?</h2>
+        <div className="mt-6 grid gap-5 md:grid-cols-2">
+          <article className="panel p-5"><h3 className="font-bold text-xl">What services do we provide?</h3><p className="muted mt-3 leading-7">We develop websites and software, manage digital marketing and search visibility, produce content and build CRM and AI automation workflows.</p><Link href="/services" className="mt-3 inline-block text-[#4ade80]">Explore digital services</Link></article>
+          <article className="panel p-5"><h3 className="font-bold text-xl">What is SEO, AEO and GEO?</h3><p className="muted mt-3 leading-7">SEO helps search engines discover relevant pages. AEO makes information easier to answer directly. GEO focuses on discoverability in AI-generated search responses. Useful, accurate content supports all three.</p><Link href="/services/ai-search-visibility" className="mt-3 inline-block text-[#4ade80]">Explore AI search optimization</Link></article>
+          <article className="panel p-5"><h3 className="font-bold text-xl">Where do we work?</h3><p className="muted mt-3 leading-7">Our offices are in Indore and Noida. We work remotely with businesses across India and consider international projects.</p><Link href="/contact" className="mt-3 inline-block text-[#4ade80]">Contact our team</Link></article>
+          <article className="panel p-5"><h3 className="font-bold text-xl">How much do digital services cost?</h3><p className="muted mt-3 leading-7">Our published packages specify scope and pricing in INR. Applicable GST, advertising spend and third-party charges are separate unless stated otherwise.</p><Link href="/packages" className="mt-3 inline-block text-[#4ade80]">Compare packages and pricing</Link></article>
+        </div><Link href="/faq" className="mt-5 inline-block text-[#4ade80] font-semibold">Read more frequently asked questions</Link>
+      </section>
       <section id="industries" className="py-10 sm:py-14 md:py-24">
         <div className="container-shell">
           <p className="eyebrow">Industry understanding</p>
