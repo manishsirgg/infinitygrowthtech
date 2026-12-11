@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import { site } from '@/lib/site';
-export const metadata: Metadata = { title: "Terms of Service", description: "Website information and the commercial framework for Infinity Growth Tech engagements." };
+export const metadata: Metadata = pageMetadata('/terms', "Terms of Service", "Website information and the commercial framework for Infinity Growth Tech engagements.");
 const sections = [
   {
     "title": "Website and proposals",
