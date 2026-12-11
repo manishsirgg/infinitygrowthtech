@@ -1,6 +1,6 @@
 import React from 'react';
 import { SOCIAL_LINKS } from '../constants';
-import { Facebook, Instagram, Linkedin } from 'lucide-react';
+import { Facebook, Instagram, Linkedin, Youtube } from 'lucide-react';
 
 const Footer: React.FC = () => {
   return (
@@ -38,6 +38,7 @@ const Footer: React.FC = () => {
 
         {/* Social Icons */}
         <div className="flex gap-4">
+          <a href={SOCIAL_LINKS.youtube} target="_blank" rel="noopener noreferrer" aria-label="YouTube" className="text-gray-500 hover:text-green-400 transition-colors"><Youtube size={18} /></a>
           <a
             href={SOCIAL_LINKS.facebook}
             target="_blank"
