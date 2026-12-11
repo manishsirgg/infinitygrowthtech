@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import { site } from '@/lib/site';
-export const metadata: Metadata = { title: "Client Support & Project Assistance", description: "Find the right channel for ongoing project questions, technical support and billing enquiries." };
+export const metadata: Metadata = pageMetadata('/support', "Client Support & Project Assistance", "Find the right channel for ongoing project questions, technical support and billing enquiries.");
 const sections = [
   {
     "title": "Existing clients",
