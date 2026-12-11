@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { pageMetadata, breadcrumbs } from '@/lib/seo';
+import { JsonLd } from '@/components/json-ld';
 import { ProjectLogo } from '@/components/project-logo';
 import { notFound } from 'next/navigation';
 import { ArrowLeft, ArrowUpRight, CheckCircle2 } from 'lucide-react';
@@ -12,13 +14,14 @@ export function generateStaticParams() { return portfolioProjects.map(project =>
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const project = findProject((await params).slug);
   if (!project) return { title: 'Project not found' };
-  return { title: `${project.name} — Selected Work`, description: project.summary, alternates: { canonical: `/work/${project.slug}` } };
+  return pageMetadata(`/work/${project.slug}`, `${project.name} — Website & Digital Project`, project.summary);
 }
 
 export default async function WorkDetailPage({ params }: Props) {
   const project = findProject((await params).slug);
   if (!project) notFound();
   return <div className="container-shell py-8 sm:py-14 md:py-24">
+    <JsonLd data={breadcrumbs([{ name: 'Our work', path: '/work' }, { name: project.name, path: '/work/' + project.slug }])} />
     <Link href="/work" className="inline-flex items-center gap-2 text-sm text-[#b7c6cb] hover:text-[#4ade80]"><ArrowLeft size={16} aria-hidden="true" /> All projects</Link>
     <header className="grid-halo mt-10 rounded-2xl border border-white/10 px-5 py-8 sm:px-7 md:px-14 md:py-16">
       <p className="eyebrow">{project.type} / {project.engagement}</p>
