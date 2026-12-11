@@ -4,7 +4,7 @@ export const site = {
   tagline: 'Architecting Digital Growth.',
   positioning: 'Digital Growth, AI & Technology Solutions',
   description: 'Infinity Growth Tech brings together website and software development, digital marketing, SEO, AEO/GEO, branding and intelligent automation for growing businesses.',
-  email: 'infinitygrowthtech@gmail.com',
+  email: 'info@infinitygrowthtech.com',
   phone: '+91 7828199500',
   tel: '+917828199500',
   whatsapp: 'https://wa.me/917828199500',
