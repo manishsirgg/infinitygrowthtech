@@ -2,7 +2,7 @@ export const site = {
   name: 'Infinity Growth Tech',
   url: 'https://infinitygrowthtech.com',
   description: 'Websites, digital platforms, marketing and automation designed for growing businesses.',
-  email: 'hello@infinitygrowthtech.com', // Confirm inbox before enabling published contact details.
+  email: 'info@infinitygrowthtech.com', // Confirm inbox before enabling published contact details.
 } as const;
 
 export const services = [
