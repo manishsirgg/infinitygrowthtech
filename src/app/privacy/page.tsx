@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import { site } from '@/lib/site';
-export const metadata: Metadata = { title: "Privacy Policy", description: "How Infinity Growth Tech handles information submitted through this website and related enquiry channels." };
+export const metadata: Metadata = pageMetadata('/privacy', "Privacy Policy", "How Infinity Growth Tech handles information submitted through this website and related enquiry channels.");
 const sections = [
   {
     "title": "Scope and contact",
