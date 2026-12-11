@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { ProjectLogo } from '@/components/project-logo';
 import {
   ArrowRight, ArrowUpRight, BookOpenText, Building2, Check, ChevronRight,
   Code2, GraduationCap, Layers3, Megaphone, Workflow,
@@ -95,23 +96,20 @@ export default function HomePage() {
             <div><p className="eyebrow">Selected work</p><h2 className="mt-4 max-w-3xl text-2xl font-extrabold tracking-tight sm:text-4xl md:text-5xl">Platforms we've developed.<br /><span className="text-[#a8b7bc]">Ideas we've put into practice.</span></h2></div>
             <Link href="/work" className="inline-flex items-center gap-2 font-semibold text-[#4ade80] hover:text-[#a6fac1]">View our portfolio <ArrowUpRight size={19} aria-hidden="true" /></Link>
           </div>
-          <p className="muted mt-6 max-w-3xl leading-7">Explore selected first-party ventures demonstrating our experience across education, property and content platforms. These are our own projects—not external client results.</p>
-          <div className="mt-6 md:mt-11 grid gap-5 md:grid-cols-3">
-            {portfolioProjects.map((project,index) => (
+          <p className="muted mt-6 max-w-3xl leading-7">Explore selected client websites and our own digital ventures across pharmaceuticals, education, real estate and publishing.</p>
+          <div className="mt-6 md:mt-11 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+            {portfolioProjects.map(project => (
               <article key={project.slug} className="panel group flex flex-col overflow-hidden">
-                <div className="portfolio-surface flex min-h-[180px] flex-col justify-between border-b border-white/10 p-6" aria-hidden="true">
-                  <span className="text-xs font-semibold uppercase tracking-[.16em] text-[#a0b5ba]">First-party venture · 0{index+1}</span>
-                  <div className="flex items-end justify-between gap-4"><span className="max-w-[220px] text-2xl font-black leading-tight tracking-tight text-white">{project.name}</span><ArrowUpRight size={27} className="text-[#4ade80]" /></div>
-                </div>
+                <ProjectLogo project={project} />
                 <div className="flex flex-1 flex-col p-6">
-                  <p className="eyebrow">{project.type}</p>
+                  <p className="eyebrow">{project.engagement} · {project.type}</p><h3 className="mt-3 text-xl font-bold text-white">{project.name}</h3>
                   <p className="muted mt-4 flex-1 leading-7">{project.summary}</p>
                   <Link href={`/work/${project.slug}`} className="mt-7 inline-flex items-center gap-2 font-semibold text-[#4ade80] hover:text-[#a6fac1]">View project details <ArrowRight size={18} aria-hidden="true" /></Link>
                 </div>
               </article>
             ))}
           </div>
-          <p className="mt-5 text-xs text-[#95a8ae]">Project panels are branded illustrations, not screenshots. Each project detail page links to its live website.</p>
+          <p className="mt-5 text-xs text-[#95a8ae]">Each project detail page links to its live website.</p>
         </div>
       </section>
 
