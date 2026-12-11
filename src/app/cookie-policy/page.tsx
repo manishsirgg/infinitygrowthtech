@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import { site } from '@/lib/site';
-export const metadata: Metadata = { title: "Cookie & Website Technologies Policy", description: "Information about essential website technologies, security checks and external services." };
+export const metadata: Metadata = pageMetadata('/cookie-policy', "Cookie Policy", "Learn how Infinity Growth Tech uses cookies and related website technologies.");
 const sections = [
   {
     "title": "Website operation",

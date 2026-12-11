@@ -1,12 +1,10 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
 import { serviceCatalog } from '@/lib/content';
 
-export const metadata: Metadata = {
-  title: 'Digital & Technology Services',
-  description: 'Explore website development, software, digital marketing, SEO, AEO/GEO, branding, marketplace management and intelligent automation.',
-};
+export const metadata: Metadata = pageMetadata('/services', "Digital Marketing, Web Development & AI Services", "Explore SEO, AEO, GEO, social media marketing, paid advertising, websites, software, branding and AI automation services for businesses.");
 
 export default function ServicesPage() {
   return <div className="container-shell py-10 sm:py-14 md:py-24">

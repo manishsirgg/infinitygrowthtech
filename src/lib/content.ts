@@ -91,7 +91,7 @@ export const serviceCatalog: Service[] = [
   "slug": "ai-search-visibility",
   "category": "Grow",
   "title": "AI Search Visibility — AEO & GEO",
-  "summary": "Understand how ChatGPT and Google AI describe, discover and cite your brand, and develop a strategy to improve discoverability.",
+  "summary": "Answer engine optimization (AEO) and generative engine optimization (GEO) services help businesses improve discoverability across Google AI and ChatGPT search through content clarity, technical SEO and AI visibility monitoring.",
   "audience": "Businesses seeking visibility beyond conventional search results.",
   "outcomes": [
     "Understand sampled AI visibility and competitor presence",
@@ -111,6 +111,18 @@ export const serviceCatalog: Service[] = [
     "Report progress or hand over the completed work"
   ],
   "faq": [
+    {
+      "question": "What is answer engine optimization (AEO)?",
+      "answer": "AEO organizes useful, accurate information around real customer questions so answer systems can identify and interpret relevant passages."
+    },
+    {
+      "question": "What is generative engine optimization (GEO)?",
+      "answer": "GEO focuses on making a brand and its evidence easier to discover and reference in AI-generated responses. It builds on technical SEO, authoritative information and consistent business identity."
+    },
+    {
+      "question": "Do AEO and GEO replace traditional SEO?",
+      "answer": "No. Crawlable pages, clear content, reliable sources and a useful website remain essential. AI visibility monitoring complements conventional search measurement."
+    },
     {
       "question": "Does weekly tracking mean weekly billing?",
       "answer": "No. Weekly and daily describe refresh frequency; fees are monthly per brand."

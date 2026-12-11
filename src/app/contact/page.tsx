@@ -1,10 +1,11 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import { Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { SocialLinks } from '@/components/social-links';
 import { ContactForm } from '@/components/contact-form';
 import { offices, site } from '@/lib/site';
 
-export const metadata: Metadata = { title: 'Contact', description: 'Discuss a website, digital platform, marketing or automation project with Infinity Growth Tech. Find our Indore and Noida offices.' };
+export const metadata: Metadata = pageMetadata('/contact', "Contact Our Indore & Noida Digital Agency", "Contact Infinity Growth Tech for website development, digital marketing, SEO and AI automation. Offices in Indore and Noida.");
 
 export default function ContactPage() {
   return <section className="container-shell py-10 sm:py-8 sm:py-14 md:py-24">

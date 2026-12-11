@@ -1,9 +1,9 @@
 export const site = {
   name: 'Infinity Growth Tech',
-  url: 'https://infinitygrowthtech.com',
+  url: 'https://www.infinitygrowthtech.com',
   tagline: 'Architecting Digital Growth.',
   positioning: 'Digital Growth, AI & Technology Solutions',
-  description: 'Infinity Growth Tech brings together website and software development, digital marketing, SEO, AEO/GEO, branding and intelligent automation for growing businesses.',
+  description: 'Digital marketing, website and software development, SEO, AEO, GEO and AI automation agency in Indore and Noida, serving businesses across India.',
   email: 'info@infinitygrowthtech.com',
   phone: '+91 7828199500',
   tel: '+917828199500',
