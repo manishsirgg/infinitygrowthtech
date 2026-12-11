@@ -38,6 +38,7 @@ export const services = [
 ] as const;
 
 export const featuredWork = [
+  { name: 'Lexus Biomedics', category: 'Pharmaceutical corporate website', description: 'Corporate website and product catalogue.', href: 'https://lexusbiomedics.com', slug: 'lexus-biomedics' },
   { name: 'Vidya Infinity', category: 'Education platform', description: 'A digital platform for discovering educational programmes, institutions and learning opportunities.', href: 'https://vidyainfinity.com', slug: 'vidya-infinity' },
   { name: 'Brick Infinity', category: 'Property platform', description: 'Digital property discovery and listing experience designed around real estate enquiries.', href: 'https://brickinfinity.com', slug: 'brick-infinity' },
   { name: 'EvoLeveX', category: 'Content ecosystem', description: 'A multi-format publishing and audience platform focused on personal performance.', href: 'https://evolevex.com', slug: 'evolevex' },
