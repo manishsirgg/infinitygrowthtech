@@ -54,6 +54,11 @@ export default function CardClient() {
           <a href="/packages" className={button + ' mt-3'}>Explore service packages <ArrowUpRight size={17} /></a>
           <h2 className="mb-3 mt-8 text-xs font-bold uppercase tracking-widest text-[#90b29f]">Contact details</h2>
           <div className="grid gap-2 break-words text-sm text-[#c7d8ce]"><a href={'tel:' + site.tel}>{site.phone}</a><a href={'mailto:' + site.email}>{site.email}</a><a href={site.url}>infinitygrowthtech.com</a></div>
+          <section className="mt-8 rounded-2xl border border-[#254638] bg-[#101f17] p-5 text-center" aria-labelledby="google-review-heading">
+            <h2 id="google-review-heading" className="text-xl font-bold text-white">Your feedback matters.</h2>
+            <p className="mt-2 text-sm text-[#b8c9c0]">Explore our Google Business Profile and share your experience with Infinity Growth Tech.</p>
+            <a href="https://share.google/nwrkltx8eUiZ3TXLf" target="_blank" rel="noopener noreferrer" className={button + ' mt-4'}><Globe size={18} aria-hidden="true" /> View profile &amp; review on Google <ArrowUpRight size={16} aria-hidden="true" /></a>
+          </section>
           <section className="mt-8 rounded-2xl border border-[#254638] bg-[#101f17] p-5 text-center">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/card/qr.svg" alt="QR code linking to Infinity Growth Tech digital visiting card" width={180} height={180} className="mx-auto mb-4 h-[180px] w-[180px] rounded-xl bg-white p-2" />
