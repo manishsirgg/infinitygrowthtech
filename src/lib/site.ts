@@ -10,6 +10,12 @@ export const site = {
   whatsapp: 'https://wa.me/917828199500',
 } as const;
 
+export const socialLinks = [
+  { name: 'YouTube', href: 'https://youtube.com/@infinitygrowthtech' },
+  { name: 'Instagram', href: 'https://instagram.com/infinitygrowthtech' },
+  { name: 'Facebook', href: 'https://facebook.com/infinitygrowthtech' },
+] as const;
+
 export const offices = [
   {
     city: 'Indore',

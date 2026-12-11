@@ -84,7 +84,8 @@ export const CONTACT: ContactInfo = {
 };
 
 export const SOCIAL_LINKS = {
-  facebook: 'https://www.facebook.com/infinitygrowthtech',
-  instagram: 'https://www.instagram.com/infinitygrowthtech/',
+  youtube: 'https://youtube.com/@infinitygrowthtech',
+  facebook: 'https://facebook.com/infinitygrowthtech',
+  instagram: 'https://instagram.com/infinitygrowthtech',
   linkedin: 'https://www.linkedin.com/company/infinitygrowthtech',
 };
