@@ -1,15 +1,12 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import { ArrowUpRight, MessageCircle, ShieldCheck } from 'lucide-react';
 import { packageGroups } from '@/lib/packages';
 import { site } from '@/lib/site';
 import { PackageCatalogue } from '@/components/package-catalogue';
 
-export const metadata: Metadata = {
-  title: 'Service Packages & Pricing 2027',
-  description: 'Explore transparent packages for Instagram, Facebook, LinkedIn, YouTube, strategic content and media production, photography, videography, Google, Meta and LinkedIn Ads, SEO, AEO, GEO, AI search visibility, websites, e-commerce, custom web applications, SaaS, maintenance, Amazon and Flipkart seller services, WhatsApp, email, CRM, AI and branding across India.',
-  alternates: { canonical: '/packages' },
-};
+export const metadata: Metadata = pageMetadata('/packages', "Digital Marketing & Website Packages 2027", "Compare published INR pricing for websites, social media, SEO, AEO, GEO, paid advertising, CRM and AI automation. Explore scopes and request a quote.");
 
 const industries = ['Food & Hospitality', 'Retail & E-commerce', 'Education & Training', 'Real Estate', 'Healthcare & Wellness', 'Professional Services', 'Manufacturing & Industrial', 'Travel & Tourism', 'Beauty & Lifestyle', 'Technology & SaaS', 'Personal Brands', 'Local Businesses', 'Logistics & Distribution', 'B2B Enterprises', 'Startups & Emerging Brands'];
 
