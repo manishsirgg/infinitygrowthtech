@@ -1,6 +1,6 @@
 /**
  * Editorially maintained public content. All portfolio examples here are
- * first-party ventures, not third-party client case studies or result claims.
+ * first-party ventures and client website projects, not unverified result claims.
  */
 export type Service = {
   slug: string;
@@ -288,26 +288,34 @@ export const serviceCatalog: Service[] = [
 export type PortfolioProject = {
   slug: string; name: string; type: string; url: string;
   summary: string; scope: string[]; note: string;
+  logo: string; logoBackground: 'dark' | 'light'; engagement: 'First-party venture' | 'Client website';
 };
 
 export const portfolioProjects: PortfolioProject[] = [
   {
+    slug: 'lexus-biomedics', name: 'Lexus Biomedics', type: 'Pharmaceutical corporate website',
+    url: 'https://lexusbiomedics.com', logo: 'https://lexusbiomedics.com/brand/lb-symbol.png', logoBackground: 'light', engagement: 'Client website',
+    summary: 'A responsive corporate website showcasing the pharmaceutical company, its product catalogue and business enquiry channels.',
+    scope: ['Corporate website design and development', 'Product catalogue presentation', 'Contact and distributor enquiry access'],
+    note: 'A client website development project. The portfolio describes the delivered website scope, not commercial or clinical performance outcomes.',
+  },
+  {
     slug: 'vidya-infinity', name: 'Vidya Infinity', type: 'Education platform',
-    url: 'https://vidyainfinity.com',
+    url: 'https://vidyainfinity.com', logo: 'https://vidyainfinity.com/brand/vidya-student-logo.png', logoBackground: 'light', engagement: 'First-party venture',
     summary: 'An education-oriented platform for exploring courses, institutions and learning opportunities.',
     scope: ['Multi-category course and institution listings', 'Content-driven discovery journeys', 'Responsive pages and administration-oriented architecture'],
     note: 'A first-party venture, shown as a demonstration of development and product experience rather than an external client engagement.',
   },
   {
     slug: 'brick-infinity', name: 'Brick Infinity', type: 'Real estate platform',
-    url: 'https://brickinfinity.com',
+    url: 'https://brickinfinity.com', logo: 'https://brickinfinity.com/logo.png', logoBackground: 'light', engagement: 'First-party venture',
     summary: 'A digital property browsing and listing experience.',
     scope: ['Property detail experiences', 'Structured listing information', 'Responsive property discovery'],
     note: 'A first-party venture. No external client performance claim is made.',
   },
   {
     slug: 'evolevex', name: 'EvoLeveX', type: 'Publishing and audience platform',
-    url: 'https://evolevex.com',
+    url: 'https://evolevex.com', logo: 'https://evolevex.com/brand/evolevex-logo.webp', logoBackground: 'dark', engagement: 'First-party venture',
     summary: 'A branded digital content and community ecosystem built around editorial and media experiences.',
     scope: ['Branded website experience', 'Editorial and media information architecture', 'Multi-section digital product foundation'],
     note: 'A first-party venture included to illustrate design and application capabilities.',
