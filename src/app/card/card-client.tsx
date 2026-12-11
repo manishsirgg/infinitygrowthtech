@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { SocialLinks } from '@/components/social-links';
 import { site } from '@/lib/site';
 import { Phone, MessageCircle, Mail, Globe, Download, Share2, Copy, MessageSquare, ArrowUpRight } from 'lucide-react';
 
@@ -49,6 +50,8 @@ export default function CardClient() {
             <a href="/" className={button}><Globe size={18} /> Website</a>
             <button type="button" onClick={share} className={button}><Share2 size={18} /> Share card</button>
           </div>
+          <h2 className="mb-3 mt-8 text-xs font-bold uppercase tracking-widest text-[#90b29f]">Follow us</h2>
+          <SocialLinks className="grid grid-cols-1 gap-2 min-[380px]:grid-cols-3" />
           <h2 className="mb-3 mt-8 text-xs font-bold uppercase tracking-widest text-[#90b29f]">Our services</h2>
           <div>{offerings.map(([name, description]) => <a href="/services" key={name} className="flex items-center justify-between gap-3 border-t border-[#20372b] py-4"><div><strong className="text-white">{name}</strong><p className="mt-1 text-sm text-[#b8c9c0]">{description}</p></div><ArrowUpRight size={17} className="shrink-0 text-[#35f979]" /></a>)}</div>
           <a href="/packages" className={button + ' mt-3'}>Explore service packages <ArrowUpRight size={17} /></a>
