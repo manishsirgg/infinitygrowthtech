@@ -96,6 +96,10 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="container-shell pb-10 md:pb-16">
+        <div className="panel flex flex-col items-start justify-between gap-5 p-6 md:flex-row md:items-center md:p-9"><div><p className="eyebrow">Infinity Business Podcast</p><h2 className="mt-3 text-2xl font-bold md:text-3xl">Your story. Your expertise. Your voice.</h2><p className="muted mt-3 max-w-2xl leading-7">Apply for a hosted business interview and explore paid guest content packages for entrepreneurs, professionals and industry experts.</p></div><Link href="/podcast" className="button-primary shrink-0">Explore the podcast <ArrowUpRight size={18} aria-hidden="true"/></Link></div>
+      </section>
+
       <section id="work" className="border-y border-white/10 bg-[#0c1216] py-10 sm:py-14 md:py-24">
         <div className="container-shell">
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
