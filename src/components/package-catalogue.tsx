@@ -2,20 +2,21 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
+import { podcastEnquiry } from '@/lib/podcast';
 import { ArrowUpRight, CheckCircle2, Search } from 'lucide-react';
 import { packageGroups, marketplaceExtras, serviceSubcategories, type PackageGroup } from '@/lib/packages';
 import { SocialPackageSelector } from '@/components/social-package-selector';
 import { ProductionPackageBrowser } from '@/components/production-package-browser';
 
 const families = [
-  { title: 'Social media & content', ids: ['social-media','linkedin-marketing','youtube-marketing','combined-social','video-youtube'] },
+  { title: 'Social media & content', ids: ['social-media','linkedin-marketing','youtube-marketing','combined-social','video-youtube','podcast-guest'] },
   { title: 'Advertising & discovery', ids: ['paid-advertising','seo-discovery','ai-search-visibility','unified-search','customer-communication'] },
   { title: 'Websites & technology', ids: ['web-development','ecommerce-development','web-applications','website-care','crm-automation'] },
   { title: 'Commerce & brand', ids: ['marketplaces','branding-growth'] },
 ];
 const shortNames: Record<string,string> = {
   'social-media':'Instagram & Facebook', 'linkedin-marketing':'LinkedIn', 'youtube-marketing':'YouTube',
-  'combined-social':'Combined social plans', 'video-youtube':'Content & media production',
+  'podcast-guest':'Podcast guest packages', 'combined-social':'Combined social plans', 'video-youtube':'Content & media production',
   'paid-advertising':'Paid advertising', 'seo-discovery':'SEO & Google Maps', 'ai-search-visibility':'AI Search (AEO & GEO)', 'unified-search':'Unified SEO + AEO/GEO', 'customer-communication':'Customer engagement',
   'web-development':'Business websites', 'ecommerce-development':'E-commerce websites', 'web-applications':'Web apps & SaaS',
   'website-care':'Website & app care', 'crm-automation':'CRM, AI & automation', 'marketplaces':'Amazon & Flipkart', 'branding-growth':'Branding & identity'
@@ -37,6 +38,7 @@ export function PackageDetails({ group, initialPackage }: { group: PackageGroup;
   const selectedFilter = filters.find(f => f.title === filter);
   const visiblePackages = selectedFilter ? group.packages.filter(p => selectedFilter.names.includes(p.title)) : group.packages;
   return <div>
+        {group.id === 'podcast-guest' && <Link href="/podcast" className="button-outline mt-4">About the Infinity Business Podcast <ArrowUpRight size={16}/></Link>}
         {filters.length > 0 && <div className="mt-4">
           <label className="block text-xs font-semibold text-[#a4b8bd] sm:hidden">Service type<select aria-label="Service type" value={filter} onChange={e=>setFilter(e.target.value)} className="mt-2 min-h-12 w-full rounded-xl border border-white/20 bg-[#10171c] px-3 text-base text-white">{filters.map(f=><option key={f.title}>{f.title}</option>)}</select></label>
           <div className="hidden flex-wrap gap-2 sm:flex" role="group" aria-label="Filter service packages">{filters.map(f=><button key={f.title} type="button" aria-pressed={filter===f.title} onClick={()=>setFilter(f.title)} className={`rounded-lg border px-3 py-2 text-sm font-semibold ${filter===f.title?'border-[#4ade80] bg-[#4ade80]/10 text-[#4ade80]':'border-white/20 text-[#dce7e8]'}`}>{f.title}</button>)}</div>
@@ -77,7 +79,7 @@ export function PackageDetails({ group, initialPackage }: { group: PackageGroup;
               </ul><p className="mt-4 border-t border-white/10 pt-4 text-xs leading-5 text-[#a4b8bd]">{pkg.note}</p></div>
             </div>
             <div className="mt-2 sm:mt-4">
-              <Link href={`/contact?subject=Package%20Consultation&package=${slugify(pkg.title)}`} className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-lg border border-[#4ade80]/60 px-4 py-3 text-sm font-semibold text-[#4ade80] transition-colors hover:bg-[#4ade80]/10">Request this package <ArrowUpRight size={16} aria-hidden="true"/></Link>
+              <Link href={group.id === 'podcast-guest' ? podcastEnquiry(pkg.title) : `/contact?subject=Package%20Consultation&package=${slugify(pkg.title)}`} className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-lg border border-[#4ade80]/60 px-4 py-3 text-sm font-semibold text-[#4ade80] transition-colors hover:bg-[#4ade80]/10">Request this package <ArrowUpRight size={16} aria-hidden="true"/></Link>
             </div>
           </article>)}
         </div>}
