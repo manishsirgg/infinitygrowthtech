@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { pageMetadata } from '@/lib/seo';
 import { Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { SocialLinks } from '@/components/social-links';
@@ -38,7 +39,7 @@ export default function ContactPage() {
             <address className="muted mt-3 not-italic leading-7">
               <span className="block">{office.address}</span>
               <span className="block">{office.region}</span>
-            </address>
+            </address><Link href={'/locations/'+office.city.toLowerCase()} className="mt-4 inline-block text-[#4ade80] font-semibold hover:underline">Explore services in {office.city}</Link>
           </article>
         ))}
       </div>
