@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { ArrowUpRight, Mic, Video, Users, CheckCircle2, MessageCircle } from 'lucide-react';
 import { pageMetadata, breadcrumbs } from '@/lib/seo';
 import { JsonLd } from '@/components/json-ld';
-import { podcastName, podcastPackages, podcastEnquiry, podcastTerms } from '@/lib/podcast';
+import { podcastName, podcastPackages, podcastEnquiry, podcastTerms, podcastRecordingTerms } from '@/lib/podcast';
 import { site, socialLinks } from '@/lib/site';
 
 export const metadata = pageMetadata('/podcast', 'Infinity Business Podcast — Become a Guest', 'Apply to join a hosted business podcast by Infinity Growth Tech. Explore paid guest interview, video production and content distribution packages.');
@@ -10,7 +10,8 @@ export const metadata = pageMetadata('/podcast', 'Infinity Business Podcast — 
 const questions = [
   ['Who can apply?', 'Entrepreneurs, founders, business owners, professionals and industry experts with a useful story or practical insights to share. Participation is subject to editorial review.'],
   ['Is this paid guest participation?', 'Yes. The guest packages cover interview preparation, recording, editing and agreed content distribution. Commercial participation is disclosed where appropriate.'],
-  ['Where will recording take place?', 'The studio location and recording date are agreed before booking. Travel and special-location production are quoted separately.'],
+  ['Where will recording take place?', 'We can arrange a standard one-to-one interview at a mutually agreed suitable location within the package scope. If a rented studio, paid venue or enhanced on-location setup is requested or required, we quote those costs separately before confirming the recording date.'],
+  ['Is studio rental included in the package price?', podcastRecordingTerms],
   ['Will I receive the edited content?', 'Yes. Final edited deliverables are included according to your selected package. Usage rights and publishing arrangements are confirmed in writing.'],
   ['Are views or leads guaranteed?', 'No. We provide the agreed production and distribution deliverables, not a guarantee of views, followers, leads or sales.'],
   ['How do I book?', 'Submit an enquiry with your business, expertise, preferred topic, city and package. We review suitability, confirm pricing and availability, and agree the recording scope before any payment.'],
@@ -43,6 +44,7 @@ export default function PodcastPage() {
       <div className="container-shell py-10 md:py-16">
         <p className="eyebrow">Paid guest packages</p><h2 className="mt-3 text-3xl font-bold">Choose your content experience.</h2>
         <p className="muted mt-3">Indicative launch rates for the first five eligible paying guests, subject to confirmation. Prices exclude applicable GST.</p>
+        <div className="panel mt-4 border-[#4ade80]/30 p-4 sm:p-5"><h3 className="font-bold text-[#4ade80]">Recording arrangements &amp; studio costs</h3><p className="muted mt-2 text-sm leading-6">{podcastRecordingTerms}</p></div>
         <div className="mt-6 grid gap-4 md:grid-cols-3">{podcastPackages.map(pkg=><article key={pkg.title} className="panel flex flex-col p-5 sm:p-6"><h3 className="text-xl font-bold">{pkg.title}</h3><p className="muted mt-2 text-sm">{pkg.description}</p><p className="mt-4 text-3xl font-black text-[#4ade80]">{pkg.price}<span className="ml-2 text-sm font-medium text-[#b4c5c9]">/ episode</span></p><p className="mt-1 text-xs text-[#a8b7bc]">Indicative standard rate: {pkg.standardPrice}</p><ul className="mt-5 flex-1 space-y-3 border-t border-white/10 pt-4">{pkg.features.map(feature=><li key={feature} className="flex gap-2 text-sm leading-6"><CheckCircle2 size={17} className="mt-1 shrink-0 text-[#4ade80]"/>{feature}</li>)}</ul><Link href={podcastEnquiry(pkg.title)} className="button-primary mt-6">Enquire about this package <ArrowUpRight size={16}/></Link></article>)}</div>
         <p className="muted mt-5 text-sm leading-6">{podcastTerms}</p>
       </div>
