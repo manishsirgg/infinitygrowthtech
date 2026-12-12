@@ -6,7 +6,7 @@ import { packageGroups } from '@/lib/packages';
 import { site } from '@/lib/site';
 import { PackageCatalogue } from '@/components/package-catalogue';
 
-export const metadata: Metadata = pageMetadata('/packages', "Digital Marketing & Website Packages 2027", "Compare published INR pricing for websites, social media, SEO, AEO, GEO, paid advertising, CRM, podcast guest participation and AI automation. Explore scopes and request a quote.");
+export const metadata: Metadata = pageMetadata('/packages', "Digital Marketing & Website Packages 2027", "Compare published INR pricing for websites, social media, SEO, AEO, GEO, paid advertising, CRM, podcast guest participation, AI video production, commercial advertising and AI automation. Explore scopes and request a quote.");
 
 const industries = ['Food & Hospitality', 'Retail & E-commerce', 'Education & Training', 'Real Estate', 'Healthcare & Wellness', 'Professional Services', 'Manufacturing & Industrial', 'Travel & Tourism', 'Beauty & Lifestyle', 'Technology & SaaS', 'Personal Brands', 'Local Businesses', 'Logistics & Distribution', 'B2B Enterprises', 'Startups & Emerging Brands'];
 
@@ -37,7 +37,7 @@ export default function PackagesPage() {
       <div className="mt-4 panel flex flex-wrap items-center justify-between gap-3 p-4"><div><h3 className="font-bold">Not sure which plan is right?</h3><p className="muted mt-1 text-sm">Share your business goals and budget for a tailored recommendation.</p></div><Link href="/contact?subject=Package%20Consultation" className="button-primary">Request a consultation <ArrowUpRight size={16} aria-hidden="true"/></Link></div>
     </section>
     <section className="container-shell pb-7"><div className="panel flex flex-wrap items-center justify-between gap-4 p-5"><div><p className="eyebrow">Infinity Business Podcast</p><h2 className="mt-2 text-xl font-bold">Become a podcast guest</h2><p className="muted mt-2 text-sm">Explore paid hosted interview, editing and distribution packages, separate from our podcast editing services.</p></div><Link href="/podcast#guest-packages" className="button-outline">Compare guest packages <ArrowUpRight size={16}/></Link></div></section>
-    <div className="border-y border-white/10 bg-[#0c1216]"><PackageCatalogue /></div>
+    <section className="container-shell pb-7"><div className="panel flex flex-wrap items-center justify-between gap-4 p-5"><div><p className="eyebrow">AI Video Production &amp; Commercial Advertising</p><h2 className="mt-2 text-xl font-bold">Human Creativity. AI-Powered Production. Commercial Impact.</h2><p className="muted mt-2 text-sm">Reel editing from ₹999, AI presenter videos from ₹2,999 and cinematic AI advertisements from ₹7,999. Original commercial production is separate from social media management.</p></div><Link href="/services/ai-video-production" className="button-outline">Explore AI video production <ArrowUpRight size={16}/></Link></div></section><div className="border-y border-white/10 bg-[#0c1216]"><PackageCatalogue /></div>
     <section id="industries" className="container-shell scroll-mt-28 pt-6">
       <details className="panel p-5"><summary className="cursor-pointer font-bold">Industries we serve</summary><p className="muted mt-3">One growth partner. Every industry. Every stage.</p><div className="mt-4 flex flex-wrap gap-2">{industries.map(i=><span key={i} className="rounded-full border border-white/10 px-3 py-2 text-sm">{i}</span>)}</div></details>
     </section>
@@ -46,7 +46,7 @@ export default function PackagesPage() {
         <div className="flex items-center gap-3"><ShieldCheck className="text-[#4ade80]" size={26} aria-hidden="true"/><h2 className="text-2xl font-bold">Clear scope. Transparent terms.</h2></div>
         <div className="mt-7 grid gap-5 text-sm leading-7 text-[#c5d5d8] md:grid-cols-2 lg:grid-cols-3">
           <p>Fixed prices cover the stated standard scope; prices marked + are starting estimates. International, multi-location and customised engagements are quoted separately based on scope and support needs. All fees exclude applicable GST.</p>
-          <p>Advertising spend, marketplace fees, hosting, messaging, software and AI usage are charged separately.</p>
+          <p>Advertising spend, marketplace fees, hosting, messaging and software are charged separately. Standard AI generation is included only in expressly scoped video production packages; exceptional credits and other AI usage are extra.</p>
           <p>Client-supplied materials are assumed unless production is contracted. Content quantities are monthly totals, not per platform, unless stated otherwise. One consolidated revision round is included unless stated otherwise.</p>
           <p>Development projects require an agreed written scope. Standard websites: 50% advance and 50% before handover. Larger commerce and software projects: proposed 40/30/20/10 milestone payments, confirmed in the agreement.</p>
           <p>Development fees exclude domain, hosting, premium software, payment gateway fees, copywriting and photography unless included. Post-launch bug support covers agreed functionality only; ongoing care and new features are separate. Commerce and custom project revisions and support are agreed in writing.</p>
