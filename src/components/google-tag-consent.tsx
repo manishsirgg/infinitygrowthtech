@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import Link from 'next/link';
 
-const containerId = 'GTM-WKB5B46B';
+const containerId = 'GTM-TNH25GQ3';
 const preferenceKey = 'igt-analytics-consent-v1';
 type Consent = 'granted' | 'denied';
 type TagWindow = Window & { dataLayer?: unknown[]; igtTagStarted?: boolean };
