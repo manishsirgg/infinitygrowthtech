@@ -16,6 +16,45 @@ export type Service = {
 
 export const serviceCatalog: Service[] = [
   {
+  "slug": "ai-video-production",
+  "category": "Grow",
+  "title": "AI Video Production & Commercial Advertising",
+  "summary": "Human Creativity. AI-Powered Production. Commercial Impact. Original scripted advertisements, virtual presenters, AI product videos and cinematic brand films for businesses.",
+  "audience": "Businesses, agencies and personal brands seeking original promotional video assets for organic content or paid campaigns.",
+  "outcomes": [
+    "Distinctive brand storytelling",
+    "Campaign-ready creative assets",
+    "Defined production scope and transparent pricing"
+  ],
+  "deliverables": [
+    "AI presenter videos from ₹2,999",
+    "AI product promotional videos from ₹4,999",
+    "Scripted commercial advertisements from ₹5,999",
+    "Cinematic AI advertisements from ₹7,999; premium brand films from ₹19,999",
+    "Concept, script, storyboard, scene generation and post-production as scoped"
+  ],
+  "process": [
+    "Agree campaign objective, audience and approved brand assets",
+    "Develop and approve concept, script and storyboard",
+    "Generate scenes and edit with human creative direction",
+    "Review, revise and deliver agreed output formats"
+  ],
+  "faq": [
+    {
+      "question": "Are cinematic AI advertisements included in social media packages?",
+      "answer": "No. Standard reel editing and original commercial production are separate services."
+    },
+    {
+      "question": "What is included in the starting price?",
+      "answer": "The agreed standard production scope and one consolidated revision. Exceptional generation costs, licensed assets, physical shoots, extra formats and major concept changes are quoted separately. GST is extra."
+    },
+    {
+      "question": "Can you create character-led advertisements?",
+      "answer": "Yes, subject to agreed creative scope, suitable references and necessary likeness and asset permissions."
+    }
+  ]
+},
+  {
     slug: 'website-development', category: 'Build', title: 'Website & Landing Page Development',
     summary: 'Fast, responsive websites and focused landing pages built to explain your offer and make enquiries easier.',
     audience: 'Businesses launching a new digital presence or improving an existing website.',
