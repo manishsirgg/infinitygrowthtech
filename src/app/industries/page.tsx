@@ -1,0 +1,6 @@
+import Link from 'next/link';
+import { industries } from '@/lib/industries';
+import { pageMetadata, breadcrumbs } from '@/lib/seo';
+import { JsonLd } from '@/components/json-ld';
+export const metadata = pageMetadata('/industries','Digital Marketing & Technology Solutions by Industry','Explore industry-specific digital marketing, website development, SEO and automation solutions for businesses across India.');
+export default function IndustriesPage(){return <section className="container-shell py-12 md:py-20"><JsonLd data={breadcrumbs([{name:'Industries',path:'/industries'}])}/><p className="eyebrow">Build. Grow. Automate.</p><h1 className="mt-3 text-4xl font-black md:text-6xl">Digital growth solutions by industry</h1><p className="muted mt-5 max-w-3xl leading-8">Different businesses need different strategies. Explore practical use cases and services tailored to your sector.</p><div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{industries.map(i=><article key={i.slug} className="panel p-6"><h2 className="text-xl font-bold">{i.name}</h2><p className="muted mt-3 leading-7">{i.description}</p><Link className="mt-4 inline-block font-semibold text-[#4ade80]" href={'/industries/'+i.slug}>Explore solutions</Link></article>)}</div><Link href="/contact" className="button-primary mt-8">Discuss your industry</Link></section>}
