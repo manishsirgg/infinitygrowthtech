@@ -1,5 +1,5 @@
 # Google tag setup
-Container: GTM-WKB5B46B. The current Next.js layout loads the Google tag only after analytics opt-in. Advertising consent remains denied. No second direct GA4 snippet is installed. No noscript iframe is included because it would bypass the consent choice.
+Container: GTM-TNH25GQ3. The current Next.js layout loads the Google tag only after analytics opt-in. Advertising consent remains denied. No second direct GA4 snippet is installed. No noscript iframe is included because it would bypass the consent choice.
 
 ## Before enabling measurement
 - In Google Analytics / Google tag settings, verify this container has the intended Infinity Growth Tech GA4 destination. Confirm its G- measurement ID; a container ID alone does not prove a connected destination.
