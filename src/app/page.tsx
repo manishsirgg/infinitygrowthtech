@@ -145,6 +145,7 @@ export default function HomePage() {
         </div>
       </section>
 
+      <div className="container-shell pb-10"><Link href="/industries" className="button-outline">Explore industry-specific solutions <ArrowUpRight size={16} aria-hidden="true"/></Link></div>
       <section id="approach" className="border-y border-white/10 bg-[#0c1216] py-10 sm:py-14 md:py-24">
         <div className="container-shell">
           <p className="eyebrow">Our approach</p>
