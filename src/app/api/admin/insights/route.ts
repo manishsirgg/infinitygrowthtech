@@ -1,11 +1,13 @@
 import { NextResponse } from 'next/server';
 import { currentStaff,getSupabaseConfig,sameOrigin } from '@/lib/admin-auth';
+import { cmsEnabled } from '@/lib/insights-cms';
 import { findService } from '@/lib/content';
 export const runtime='nodejs';
 const reply=(body:object,status=200)=>NextResponse.json(body,{status,headers:{'Cache-Control':'no-store'}});
 export async function POST(request:Request){
  if(!sameOrigin(request))return reply({error:'Forbidden'},403);
  const staff=await currentStaff();if(!staff)return reply({error:'Unauthorized'},401);
+ if(!cmsEnabled)return reply({error:'CMS not activated'},503);
  const cfg=getSupabaseConfig();if(!cfg)return reply({error:'Unavailable'},503);
  try{
  const raw=await request.text();if(raw.length>90000)return reply({error:'Article too large'},400);
