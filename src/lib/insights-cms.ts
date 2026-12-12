@@ -1,0 +1,18 @@
+import 'server-only';
+import { getSupabaseConfig } from '@/lib/admin-auth';
+import { insights } from '@/lib/insights';
+import { cache } from 'react';
+export type Insight = (typeof insights)[number] & { status: 'draft'|'published'; updated_at?: string; published_at?: string|null };
+export const starterInsights: Insight[] = insights.map(a=>({...a,status:'published'}));
+export async function readCms(): Promise<Insight[]> {
+ const cfg=getSupabaseConfig(); if(!cfg) throw new Error('CMS unavailable');
+ const r=await fetch(cfg.base+'/rest/v1/igt_insights?select=slug,title,category,summary,sections,service,status,updated_at,published_at&order=slug.asc&limit=500',{headers:{apikey:cfg.secret},cache:'no-store',signal:AbortSignal.timeout(8000)});
+ if(!r.ok)throw new Error('CMS unavailable');
+ return r.json();
+}
+export const publicInsights=cache(async():Promise<Insight[]>=>{
+ const rows=await readCms();
+ const merged=new Map(starterInsights.map(a=>[a.slug,a]));
+ for(const row of rows)merged.set(row.slug,row);
+ return [...merged.values()].filter(a=>a.status==='published');
+});
