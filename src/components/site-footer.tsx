@@ -20,7 +20,7 @@ export function SiteFooter() {
         {offices.map(office => (
           <div key={office.city}>
             <p className="font-semibold text-white">{office.label}</p>
-            <p className="mt-1 leading-6">{office.address}, {office.region}</p>
+            <p className="mt-1 leading-6">{office.address}, {office.region}</p><Link href={'/locations/'+office.city.toLowerCase()} className="mt-2 inline-block text-[#4ade80] hover:underline">Digital services in {office.city}</Link>
           </div>
         ))}
       </div>
