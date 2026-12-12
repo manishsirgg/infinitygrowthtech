@@ -1,3 +1,5 @@
+import { podcastGroup } from '@/lib/podcast';
+
 export type ServicePackage = {
   title: string; price: string; unit: string; description: string;
   features: string[]; note: string;
@@ -7,6 +9,7 @@ export type PackageGroup = {
 };
 /** Public 2027 catalogue: focused services and SME bundles. */
 export const packageGroups: PackageGroup[] = [
+  podcastGroup,
   {
     "id": "industry-growth",
     "title": "Integrated Business Growth Packages",
