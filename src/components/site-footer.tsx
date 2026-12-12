@@ -25,7 +25,7 @@ export function SiteFooter() {
         ))}
       </div>
       <nav aria-label="Footer" className="grid grid-cols-2 content-start gap-x-4 gap-y-3 sm:flex sm:flex-wrap md:col-span-2 lg:col-span-1 lg:flex-col">
-        <Link href="/services">Services</Link><Link href="/industries">Industries</Link><Link href="/packages">Packages &amp; Pricing</Link><Link href="/work">Our work</Link><Link href="/podcast">Podcast</Link><Link href="/about">About</Link><Link href="/contact">Contact</Link><Link href="/faq">FAQs</Link><Link href="/support">Client support</Link><Link href="/privacy">Privacy Policy</Link><Link href="/terms">Terms of Service</Link><Link href="/refund-policy">Cancellations &amp; refunds</Link><Link href="/cookie-policy">Cookie Policy</Link>
+        <Link href="/services">Services</Link><Link href="/industries">Industries</Link><Link href="/insights">Insights</Link><Link href="/packages">Packages &amp; Pricing</Link><Link href="/work">Our work</Link><Link href="/podcast">Podcast</Link><Link href="/about">About</Link><Link href="/contact">Contact</Link><Link href="/faq">FAQs</Link><Link href="/support">Client support</Link><Link href="/privacy">Privacy Policy</Link><Link href="/terms">Terms of Service</Link><Link href="/refund-policy">Cancellations &amp; refunds</Link><Link href="/cookie-policy">Cookie Policy</Link>
       </nav>
     </div>
     <div className="container-shell mt-6 border-t border-white/10 pt-5 text-xs text-[#82969e]">

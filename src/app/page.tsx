@@ -146,6 +146,7 @@ export default function HomePage() {
       </section>
 
       <div className="container-shell pb-10"><Link href="/industries" className="button-outline">Explore industry-specific solutions <ArrowUpRight size={16} aria-hidden="true"/></Link></div>
+      <section className="container-shell pb-10 md:pb-16"><div className="panel p-6 md:p-9"><p className="eyebrow">Knowledge &amp; Insights</p><h2 className="mt-3 text-3xl font-bold">Practical ideas for digital growth.</h2><p className="muted mt-3 leading-7">Explore our guides on SEO, AEO, GEO, website development and business automation.</p><Link href="/insights" className="button-outline mt-5">Explore the knowledge hub <ArrowUpRight size={16}/></Link></div></section>
       <section id="approach" className="border-y border-white/10 bg-[#0c1216] py-10 sm:py-14 md:py-24">
         <div className="container-shell">
           <p className="eyebrow">Our approach</p>
