@@ -27,7 +27,7 @@ export const packageGroups: PackageGroup[] = [
           "Basic Google Business Profile updates where applicable (2 updates/month)",
           "Monthly performance report"
         ],
-        "note": "One brand/location; LinkedIn personal publishing via client-approved workflow; filming and paid advertising excluded."
+        "note": "One brand/location; LinkedIn personal publishing via client-approved workflow; filming and paid advertising excluded. Cinematic AI videos and scripted commercial production are separate services."
       },
       {
         "title": "Growth Professional",
@@ -41,7 +41,7 @@ export const packageGroups: PackageGroup[] = [
           "Google Business Profile management (4 updates/month) or equivalent agreed visibility activities",
           "Content strategy, promotional planning and monthly performance review"
         ],
-        "note": "One brand/location; ad management, extra travel and professional production excluded. LinkedIn or YouTube substitutions/additions quoted separately."
+        "note": "One brand/location; ad management, extra travel and professional production excluded. LinkedIn or YouTube substitutions/additions quoted separately. Cinematic AI videos and scripted commercial production are separate services."
       },
       {
         "title": "Growth Premium",
@@ -57,7 +57,7 @@ export const packageGroups: PackageGroup[] = [
           "2 WhatsApp marketing campaigns",
           "Acquisition and retention strategy and integrated monthly report"
         ],
-        "note": "One brand/location; ad budget up to ₹15,000/month; existing official WhatsApp platform and consented list up to 2,000 recipients per campaign required. Media, platform, setup, extra travel and professional production excluded. LinkedIn or YouTube substitutions/additions quoted separately."
+        "note": "One brand/location; ad budget up to ₹15,000/month; existing official WhatsApp platform and consented list up to 2,000 recipients per campaign required. Media, platform, setup, extra travel and professional production excluded. LinkedIn or YouTube substitutions/additions quoted separately. Cinematic AI videos and scripted commercial production are separate services."
       },
       {
         "title": "Growth Enterprise",
@@ -92,7 +92,7 @@ export const packageGroups: PackageGroup[] = [
           "Captions, hashtags, calendar and scheduling",
           "Monthly performance report"
         ],
-        "note": "Unique monthly assets shared across Instagram and Facebook, adapted by platform; client supplies footage; filming and paid ads excluded unless specified."
+        "note": "Unique monthly assets shared across Instagram and Facebook, adapted by platform; client supplies footage; filming and paid ads excluded unless specified. Cinematic AI videos and scripted commercial production are separate services."
       },
       {
         "title": "Meta Growth",
@@ -107,7 +107,7 @@ export const packageGroups: PackageGroup[] = [
           "8 Story adaptations",
           "Scheduling, publishing and monthly analytics"
         ],
-        "note": "Unique monthly assets shared across Instagram and Facebook, adapted by platform; client supplies footage; filming and paid ads excluded unless specified."
+        "note": "Unique monthly assets shared across Instagram and Facebook, adapted by platform; client supplies footage; filming and paid ads excluded unless specified. Cinematic AI videos and scripted commercial production are separate services."
       },
       {
         "title": "Meta Pro",
@@ -123,7 +123,7 @@ export const packageGroups: PackageGroup[] = [
           "Basic comment monitoring",
           "Monthly strategy review and reporting"
         ],
-        "note": "Unique monthly assets shared across Instagram and Facebook, adapted by platform; client supplies footage; filming and paid ads excluded unless specified."
+        "note": "Unique monthly assets shared across Instagram and Facebook, adapted by platform; client supplies footage; filming and paid ads excluded unless specified. Cinematic AI videos and scripted commercial production are separate services."
       },
       {
         "title": "Lead Accelerator",
@@ -136,7 +136,7 @@ export const packageGroups: PackageGroup[] = [
           "1 active Meta campaign",
           "1 ad creative and monthly report"
         ],
-        "note": "Ad spend and tracking setup extra; media budget up to ₹15,000/month."
+        "note": "Ad spend and tracking setup extra; media budget up to ₹15,000/month. Cinematic AI videos and scripted commercial production are separate services."
       }
     ]
   },
@@ -208,7 +208,7 @@ export const packageGroups: PackageGroup[] = [
           "4 custom thumbnails",
           "Titles, descriptions, publishing and monthly analytics"
         ],
-        "note": "Client supplies finished long-form videos; filming, advanced animation and paid promotion excluded."
+        "note": "Client supplies finished long-form videos; filming, advanced animation and paid promotion excluded. Cinematic AI videos and scripted commercial production are separate services."
       },
       {
         "title": "YouTube Growth",
@@ -223,7 +223,7 @@ export const packageGroups: PackageGroup[] = [
           "Playlist and end-screen optimisation",
           "CTR, retention and monthly reporting"
         ],
-        "note": "Client supplies finished long-form videos; filming, advanced animation and paid promotion excluded."
+        "note": "Client supplies finished long-form videos; filming, advanced animation and paid promotion excluded. Cinematic AI videos and scripted commercial production are separate services."
       },
       {
         "title": "YouTube Pro",
@@ -238,7 +238,7 @@ export const packageGroups: PackageGroup[] = [
           "SEO, chapters and publishing",
           "Content packaging, retention strategy and monthly review"
         ],
-        "note": "Client supplies footage. Filming, presenters, advanced motion graphics and paid promotion excluded."
+        "note": "Client supplies footage. Filming, presenters, advanced motion graphics and paid promotion excluded. Cinematic AI videos and scripted commercial production are separate services."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const packageGroups: PackageGroup[] = [
           "Separate platform strategies",
           "Profile optimisation, publishing and consolidated report"
         ],
-        "note": "One brand; client supplies footage and finished long-form videos where applicable. Filming, long-form editing, paid ads and daily inbox management excluded."
+        "note": "One brand; client supplies footage and finished long-form videos where applicable. Filming, long-form editing, paid ads and daily inbox management excluded. Cinematic AI videos and scripted commercial production are separate services."
       },
       {
         "title": "Social & Video Growth",
@@ -272,7 +272,7 @@ export const packageGroups: PackageGroup[] = [
           "SEO and thumbnails for 4 supplied finished videos",
           "Platform-specific strategies, publishing and consolidated reporting"
         ],
-        "note": "One brand; client supplies footage and finished long-form videos where applicable. Filming, long-form editing, paid ads and daily inbox management excluded."
+        "note": "One brand; client supplies footage and finished long-form videos where applicable. Filming, long-form editing, paid ads and daily inbox management excluded. Cinematic AI videos and scripted commercial production are separate services."
       },
       {
         "title": "Professional Influence",
@@ -286,7 +286,7 @@ export const packageGroups: PackageGroup[] = [
           "4 edited YouTube Shorts",
           "Thought leadership strategy, publishing and consolidated reporting"
         ],
-        "note": "One brand; client supplies footage and finished long-form videos where applicable. Filming, long-form editing, paid ads and daily inbox management excluded."
+        "note": "One brand; client supplies footage and finished long-form videos where applicable. Filming, long-form editing, paid ads and daily inbox management excluded. Cinematic AI videos and scripted commercial production are separate services."
       },
       {
         "title": "360° Social Growth",
@@ -301,71 +301,171 @@ export const packageGroups: PackageGroup[] = [
           "Individual platform strategies and unified calendar",
           "Cross-platform analytics and strategy review"
         ],
-        "note": "One brand; client supplies footage and finished long-form videos where applicable. Filming, long-form editing, paid ads and daily inbox management excluded."
+        "note": "One brand; client supplies footage and finished long-form videos where applicable. Filming, long-form editing, paid ads and daily inbox management excluded. Cinematic AI videos and scripted commercial production are separate services."
       }
     ]
   },
   {
     "id": "video-youtube",
     "title": "Strategic Content & Media Production",
-    "subtitle": "Beyond content. Built for impact. Human strategy, AI efficiency and professional execution.",
+    "subtitle": "Human Creativity. AI-Powered Production. Commercial Impact. Choose editing, original content or cinematic advertising.",
     "packages": [
       {
         "title": "Single Reel Edit",
         "price": "₹999+",
         "unit": "video",
-        "description": "Standard short-form edit",
+        "description": "Basic reel editing",
         "features": [
-          "1 edit up to 60 seconds",
+          "Up to 60 seconds",
           "Basic cuts, captions and audio"
         ],
-        "note": "Client supplies usable footage; standard cuts, captions and basic audio only; one consolidated revision. Complex effects, excessive raw footage and rush delivery quoted separately."
+        "note": "Client supplies usable footage; one revision per video. Extra raw footage, rush delivery and substantial changes quoted separately. GST extra."
       },
       {
-        "title": "Reel Editing Starter",
-        "price": "₹2,999",
-        "unit": "4 videos",
-        "description": "Batch short-form editing",
+        "title": "Professional Reel Editing",
+        "price": "₹1,499+",
+        "unit": "video",
+        "description": "Polished short-form editing",
         "features": [
-          "4 standard edits up to 60 seconds each",
-          "Captions and basic audio"
+          "Up to 60 seconds",
+          "Branded captions, transitions and audio"
         ],
-        "note": "Client supplies usable footage; standard cuts, captions and basic audio only; one consolidated revision. Complex effects, excessive raw footage and rush delivery quoted separately."
+        "note": "Client supplies usable footage; one revision per video. Extra raw footage, rush delivery and substantial changes quoted separately. GST extra."
       },
       {
-        "title": "Reel Editing Growth",
-        "price": "₹5,999",
+        "title": "Advanced Reel Editing",
+        "price": "₹2,499+",
+        "unit": "video",
+        "description": "Enhanced short-form storytelling",
+        "features": [
+          "Up to 60 seconds",
+          "Agreed motion graphics, visual support and sound design"
+        ],
+        "note": "Client supplies usable footage; one revision per video. Extra raw footage, rush delivery and substantial changes quoted separately. GST extra."
+      },
+      {
+        "title": "Research & Script-Based Reel",
+        "price": "₹2,999+",
+        "unit": "video",
+        "description": "Original researched content",
+        "features": [
+          "Research, hook and original script",
+          "Standard edit up to 60 seconds from supplied footage"
+        ],
+        "note": "Client supplies usable footage; one revision per video. Extra raw footage, rush delivery and substantial changes quoted separately. GST extra."
+      },
+      {
+        "title": "Reel Essentials",
+        "price": "₹7,999",
         "unit": "8 videos",
-        "description": "Consistent short-form output",
+        "description": "Professional batch editing",
         "features": [
           "8 standard edits up to 60 seconds each",
-          "Captions and basic audio"
+          "Captions, transitions, music and brand integration",
+          "One revision per video"
         ],
-        "note": "Client supplies usable footage; standard cuts, captions and basic audio only; one consolidated revision. Complex effects, excessive raw footage and rush delivery quoted separately."
+        "note": "Client supplies usable footage; one revision per video. Extra raw footage, rush delivery and substantial changes quoted separately. GST extra."
       },
       {
-        "title": "Reel Editing Pro",
-        "price": "₹8,999",
-        "unit": "12 videos",
-        "description": "High-volume short-form output",
+        "title": "Video Growth",
+        "price": "₹19,999",
+        "unit": "8 videos",
+        "description": "Original short-form content production",
         "features": [
-          "12 standard edits up to 60 seconds each",
-          "Captions and basic audio"
+          "8 researched concepts and scripts",
+          "Standard AI presenter or client footage; up to 60 seconds each",
+          "Editing, branding, CTA and on-screen text"
         ],
-        "note": "Client supplies usable footage; standard cuts, captions and basic audio only; one consolidated revision. Complex effects, excessive raw footage and rush delivery quoted separately."
+        "note": "One approved concept, one output format and one consolidated revision per video. Standard AI generation included within agreed scope; exceptional credits, licensed assets, custom likenesses and changes to approved concepts extra. GST, physical shoots, publishing and ad spend excluded."
       },
       {
-        "title": "Reel Creator",
-        "price": "₹5,999",
+        "title": "AI Presenter / Explainer",
+        "price": "₹2,999+",
+        "unit": "video",
+        "description": "Scripted virtual-presenter content",
+        "features": [
+          "Standard avatar video up to 60 seconds",
+          "Script, captions and branded presentation"
+        ],
+        "note": "One approved concept, one output format and one consolidated revision per video. Standard AI generation included within agreed scope; exceptional credits, licensed assets, custom likenesses and changes to approved concepts extra. GST, physical shoots, publishing and ad spend excluded."
+      },
+      {
+        "title": "AI Product Promotional Video",
+        "price": "₹4,999+",
+        "unit": "video",
+        "description": "Product-focused AI visual storytelling",
+        "features": [
+          "Up to 30 seconds",
+          "Concept, approved product visuals and editing"
+        ],
+        "note": "One approved concept, one output format and one consolidated revision per video. Standard AI generation included within agreed scope; exceptional credits, licensed assets, custom likenesses and changes to approved concepts extra. GST, physical shoots, publishing and ad spend excluded. Product accuracy subject to client approval."
+      },
+      {
+        "title": "Scripted Commercial Advertisement",
+        "price": "₹5,999+",
+        "unit": "video",
+        "description": "Original scripted promotional ad",
+        "features": [
+          "Up to 30 seconds",
+          "Concept, script, approved supplied or simple AI visuals, CTA and editing"
+        ],
+        "note": "One approved concept, one output format and one consolidated revision per video. Standard AI generation included within agreed scope; exceptional credits, licensed assets, custom likenesses and changes to approved concepts extra. GST, physical shoots, publishing and ad spend excluded."
+      },
+      {
+        "title": "Cinematic AI Advertisement (15–30 sec)",
+        "price": "₹7,999+",
+        "unit": "video",
+        "description": "Story-driven AI commercial",
+        "features": [
+          "Concept, script and storyboard",
+          "AI scenes, characters, dialogue or voiceover",
+          "Sound design, editing and brand integration"
+        ],
+        "note": "One approved concept, one output format and one consolidated revision per video. Standard AI generation included within agreed scope; exceptional credits, licensed assets, custom likenesses and changes to approved concepts extra. GST, physical shoots, publishing and ad spend excluded."
+      },
+      {
+        "title": "Cinematic AI Advertisement (30–60 sec)",
+        "price": "₹12,999+",
+        "unit": "video",
+        "description": "Extended cinematic advertising",
+        "features": [
+          "Concept, script and storyboard",
+          "Multi-scene AI production, audio and editing"
+        ],
+        "note": "One approved concept, one output format and one consolidated revision per video. Standard AI generation included within agreed scope; exceptional credits, licensed assets, custom likenesses and changes to approved concepts extra. GST, physical shoots, publishing and ad spend excluded."
+      },
+      {
+        "title": "Premium AI Brand Film",
+        "price": "₹19,999+",
+        "unit": "project",
+        "description": "Premium cinematic brand storytelling",
+        "features": [
+          "Creative direction and script",
+          "Agreed multi-scene production and polished post-production"
+        ],
+        "note": "One approved concept, one output format and one consolidated revision per video. Standard AI generation included within agreed scope; exceptional credits, licensed assets, custom likenesses and changes to approved concepts extra. GST, physical shoots, publishing and ad spend excluded. Duration and complexity agreed before production."
+      },
+      {
+        "title": "AI Commercial Studio",
+        "price": "₹29,999",
         "unit": "4 videos",
-        "description": "Edited short-form content",
+        "description": "Campaign-ready cinematic ad package",
         "features": [
-          "4 scripts and concepts",
-          "4 edits up to 60 seconds",
-          "Captions and 4 Reel covers",
-          "Client-supplied footage"
+          "4 original cinematic ads up to 30 seconds each",
+          "Concepts, scripts, storyboards, AI characters and scenes",
+          "Dialogue or voiceover, sound design and commercial editing"
         ],
-        "note": "No filming or paid promotion."
+        "note": "One approved concept, one output format and one consolidated revision per video. Standard AI generation included within agreed scope; exceptional credits, licensed assets, custom likenesses and changes to approved concepts extra. GST, physical shoots, publishing and ad spend excluded."
+      },
+      {
+        "title": "Custom Commercial Production",
+        "price": "Custom quotation",
+        "unit": "project",
+        "description": "Tailored advertising production",
+        "features": [
+          "Agreed concept, formats, production scope and usage rights"
+        ],
+        "note": "Quoted after discovery; physical production and third-party costs scoped separately."
       },
       {
         "title": "Reel Shoot Day",
@@ -390,7 +490,7 @@ export const packageGroups: PackageGroup[] = [
           "8 concepts and standard edited Reels up to 60 seconds each",
           "Basic captions"
         ],
-        "note": "One agreed location and shot list; travel, studio, models, specialist crew and equipment beyond agreed scope extra."
+        "note": "One agreed location and shot list; travel, studio, models, specialist crew and equipment beyond agreed scope extra. Scripted commercial ads and cinematic AI production excluded."
       },
       {
         "title": "YouTube Script",
@@ -508,50 +608,6 @@ export const packageGroups: PackageGroup[] = [
         "note": "No publishing or account management."
       },
       {
-        "title": "AI Promotional Video",
-        "price": "₹2,999+",
-        "unit": "video",
-        "description": "AI-assisted campaign storytelling",
-        "features": [
-          "1 simple video up to 30 seconds",
-          "Concept, basic editing and human quality review"
-        ],
-        "note": "Premium AI credits, voice licensing and complex sequences extra; approved assets required."
-      },
-      {
-        "title": "AI Product Showcase",
-        "price": "₹3,999+",
-        "unit": "video",
-        "description": "Product-focused visual storytelling",
-        "features": [
-          "1 short product video up to 30 seconds",
-          "Concept and approved product visuals"
-        ],
-        "note": "Product accuracy subject to client review; premium AI credits extra."
-      },
-      {
-        "title": "AI Presenter / Explainer",
-        "price": "₹3,999+",
-        "unit": "video",
-        "description": "Scripted virtual-presenter content",
-        "features": [
-          "1 standard avatar video up to 60 seconds",
-          "Script and basic branded presentation"
-        ],
-        "note": "Custom avatars, licensed voices and premium AI credits extra; consent required for likeness use."
-      },
-      {
-        "title": "AI Video Bundle",
-        "price": "₹9,999+",
-        "unit": "4 videos",
-        "description": "Coordinated promotional content",
-        "features": [
-          "4 simple AI-assisted videos up to 30 seconds each",
-          "Concepts and standard editing"
-        ],
-        "note": "Premium credits, custom avatars and complex animation extra."
-      },
-      {
         "title": "Product Photography",
         "price": "₹4,999+",
         "unit": "project",
@@ -652,7 +708,7 @@ export const packageGroups: PackageGroup[] = [
           "Basic captions and creative copy",
           "Monthly content planning and platform-ready files"
         ],
-        "note": "One brand; client supplies usable footage and approved information. No filming, publishing, account management, paid ads or daily engagement. Premium AI credits and advanced production extra."
+        "note": "One brand; client supplies usable footage and approved information. No filming, publishing, account management, paid ads or daily engagement. Premium AI credits and advanced production extra. Scripted commercial ads and cinematic AI production excluded."
       },
       {
         "title": "Content Growth",
@@ -665,7 +721,7 @@ export const packageGroups: PackageGroup[] = [
           "4 Story adaptations",
           "Content concepts, captions and monthly creative calendar"
         ],
-        "note": "One brand; client supplies usable footage and approved information. No filming, publishing, account management, paid ads or daily engagement. Premium AI credits and advanced production extra."
+        "note": "One brand; client supplies usable footage and approved information. No filming, publishing, account management, paid ads or daily engagement. Premium AI credits and advanced production extra. Scripted commercial ads and cinematic AI production excluded."
       },
       {
         "title": "Content Pro",
@@ -676,10 +732,10 @@ export const packageGroups: PackageGroup[] = [
           "16 branded static creatives",
           "12 standard Reel edits up to 60 seconds each",
           "8 Story adaptations and 4 short-form scripts",
-          "2 simple AI promotional videos up to 30 seconds each",
+          "2 simple AI promotional clips up to 30 seconds each (template-based; no cinematic scenes or scripted commercial production)",
           "Monthly creative strategy and platform-ready files"
         ],
-        "note": "One brand; client supplies usable footage and approved information. No filming, publishing, account management, paid ads or daily engagement. Premium AI credits and advanced production extra."
+        "note": "One brand; client supplies usable footage and approved information. No filming, publishing, account management, paid ads or daily engagement. Premium AI credits and advanced production extra. Scripted commercial ads and cinematic AI production excluded."
       },
       {
         "title": "Content Enterprise",
@@ -1777,10 +1833,11 @@ export const productionCategories = [
     "title": "Reels & Shorts",
     "packageTitles": [
       "Single Reel Edit",
-      "Reel Editing Starter",
-      "Reel Editing Growth",
-      "Reel Editing Pro",
-      "Reel Creator",
+      "Professional Reel Editing",
+      "Advanced Reel Editing",
+      "Research & Script-Based Reel",
+      "Reel Essentials",
+      "Video Growth",
       "Reel Shoot Day",
       "Content Shoot Pro"
     ]
@@ -1800,15 +1857,25 @@ export const productionCategories = [
     ]
   },
   {
+    "id": "ai-commercial",
+    "title": "AI Video & Commercial Ads",
+    "packageTitles": [
+      "AI Presenter / Explainer",
+      "AI Product Promotional Video",
+      "Scripted Commercial Advertisement",
+      "Cinematic AI Advertisement (15–30 sec)",
+      "Cinematic AI Advertisement (30–60 sec)",
+      "Premium AI Brand Film",
+      "AI Commercial Studio",
+      "Custom Commercial Production"
+    ]
+  },
+  {
     "id": "advertising-content",
     "title": "Advertising & Promotional Content",
     "packageTitles": [
       "Advertising Creative Campaign",
-      "LinkedIn Carousel Pack",
-      "AI Promotional Video",
-      "AI Product Showcase",
-      "AI Presenter / Explainer",
-      "AI Video Bundle"
+      "LinkedIn Carousel Pack"
     ]
   },
   {
