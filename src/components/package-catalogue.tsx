@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { podcastEnquiry } from '@/lib/podcast';
+import { podcastEnquiry, podcastRecordingTerms } from '@/lib/podcast';
 import { ArrowUpRight, CheckCircle2, Search } from 'lucide-react';
 import { packageGroups, marketplaceExtras, serviceSubcategories, type PackageGroup } from '@/lib/packages';
 import { SocialPackageSelector } from '@/components/social-package-selector';
@@ -38,7 +38,7 @@ export function PackageDetails({ group, initialPackage }: { group: PackageGroup;
   const selectedFilter = filters.find(f => f.title === filter);
   const visiblePackages = selectedFilter ? group.packages.filter(p => selectedFilter.names.includes(p.title)) : group.packages;
   return <div>
-        {group.id === 'podcast-guest' && <Link href="/podcast" className="button-outline mt-4">About the Infinity Business Podcast <ArrowUpRight size={16}/></Link>}
+        {group.id === 'podcast-guest' && <div className="panel mt-4 p-4 sm:p-5"><h4 className="font-bold text-[#4ade80]">Recording arrangements &amp; studio costs</h4><p className="muted mt-2 text-sm leading-6">{podcastRecordingTerms}</p><Link href="/podcast" className="button-outline mt-4">About the Infinity Business Podcast <ArrowUpRight size={16}/></Link></div>}
         {filters.length > 0 && <div className="mt-4">
           <label className="block text-xs font-semibold text-[#a4b8bd] sm:hidden">Service type<select aria-label="Service type" value={filter} onChange={e=>setFilter(e.target.value)} className="mt-2 min-h-12 w-full rounded-xl border border-white/20 bg-[#10171c] px-3 text-base text-white">{filters.map(f=><option key={f.title}>{f.title}</option>)}</select></label>
           <div className="hidden flex-wrap gap-2 sm:flex" role="group" aria-label="Filter service packages">{filters.map(f=><button key={f.title} type="button" aria-pressed={filter===f.title} onClick={()=>setFilter(f.title)} className={`rounded-lg border px-3 py-2 text-sm font-semibold ${filter===f.title?'border-[#4ade80] bg-[#4ade80]/10 text-[#4ade80]':'border-white/20 text-[#dce7e8]'}`}>{f.title}</button>)}</div>
