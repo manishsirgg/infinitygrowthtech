@@ -26,7 +26,7 @@ const sections = [
   {
     "title": "Service providers and external links",
     "paragraphs": [
-      "The website uses Vercel hosting, Supabase for enquiry records and Cloudflare Turnstile for verification. Turnstile receives a verification token and may receive the originating IP address. Google Tag Manager and Google Analytics may process optional website measurement data if you allow analytics. We do not intentionally transmit enquiry form contents or contact details to analytics. If you choose WhatsApp, email or another external service, that provider handles information under its own terms. Project-specific providers are identified as appropriate in the engagement."
+      "The website uses Vercel hosting, Supabase for enquiry records and Cloudflare Turnstile for verification. Turnstile receives a verification token and may receive the originating IP address. Google Tag Manager and Google Analytics may process optional website measurement data if you allow analytics. We do not intentionally transmit enquiry form contents or contact details to analytics. Embedded YouTube players load only when you choose to activate them. YouTube may then process device and viewing information under Google's own privacy policy. If you choose WhatsApp, email or another external service, that provider handles information under its own terms. Project-specific providers are identified as appropriate in the engagement."
     ]
   },
   {

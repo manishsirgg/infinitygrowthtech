@@ -17,5 +17,5 @@ export const podcastGroup: PackageGroup = {
 };
 
 export function podcastEnquiry(title?: string) {
-  return '/contact?subject=Podcast%20Guest%20Enquiry' + (title ? '&package=' + encodeURIComponent(title) : '') + '&utm_source=website&utm_medium=internal&utm_campaign=infinity_business_podcast#enquiry';
+  return '/contact?subject=Podcast%20Guest%20Enquiry' + (title ? '&package=' + encodeURIComponent(title) : '') + '#enquiry';
 }
