@@ -13,7 +13,7 @@ const sections = [
   {
     "title": "Verification and external services",
     "paragraphs": [
-      "Cloudflare Turnstile helps protect the enquiry form from automated abuse and may process browser and device signals. Links to WhatsApp and other external websites take you to services with their own privacy and cookie practices."
+      "Cloudflare Turnstile helps protect the enquiry form from automated abuse and may process browser and device signals. YouTube players are loaded only when you choose to activate them and may then use third-party browser technologies. Links to WhatsApp and other external websites take you to services with their own privacy and cookie practices."
     ]
   },
   {
