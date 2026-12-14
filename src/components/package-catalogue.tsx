@@ -6,6 +6,7 @@ import { podcastEnquiry, podcastRecordingTerms } from '@/lib/podcast';
 import { ArrowUpRight, CheckCircle2, Search } from 'lucide-react';
 import { packageGroups, marketplaceExtras, serviceSubcategories, type PackageGroup } from '@/lib/packages';
 import { SocialPackageSelector } from '@/components/social-package-selector';
+import { CrmSubscriptionPlans, crmPlans } from '@/components/crm-subscription-plans';
 import { ProductionPackageBrowser } from '@/components/production-package-browser';
 
 const families = [
@@ -34,7 +35,7 @@ const slugify = (text: string) => encodeURIComponent(text);
 
 export function PackageDetails({ group, initialPackage }: { group: PackageGroup; initialPackage?: string }) {
   const filters = serviceSubcategories[group.id] ?? [];
-  const [filter, setFilter] = useState(() => filters.find(f => initialPackage && f.names.includes(initialPackage))?.title ?? filters[0]?.title ?? '');
+  const [filter, setFilter] = useState(() => (group.id === 'crm-automation' && crmPlans.some(p => p.name === initialPackage)) ? 'CRM & WhatsApp API' : filters.find(f => initialPackage && f.names.includes(initialPackage))?.title ?? filters[0]?.title ?? '');
   const selectedFilter = filters.find(f => f.title === filter);
   const visiblePackages = selectedFilter ? group.packages.filter(p => selectedFilter.names.includes(p.title)) : group.packages;
   return <div>
@@ -44,7 +45,7 @@ export function PackageDetails({ group, initialPackage }: { group: PackageGroup;
           <div className="hidden flex-wrap gap-2 sm:flex" role="group" aria-label="Filter service packages">{filters.map(f=><button key={f.title} type="button" aria-pressed={filter===f.title} onClick={()=>setFilter(f.title)} className={`rounded-lg border px-3 py-2 text-sm font-semibold ${filter===f.title?'border-[#4ade80] bg-[#4ade80]/10 text-[#4ade80]':'border-white/20 text-[#dce7e8]'}`}>{f.title}</button>)}</div>
         </div>}
         {group.id === 'unified-search' && <div className="mt-5 panel p-5"><h4 className="font-bold">One search strategy, two complementary capabilities.</h4><p className="muted mt-2 text-sm leading-7">Combine organic website optimisation with sampled AI visibility monitoring. Subscription fees are monthly; weekly and daily refer only to the AI data refresh frequency. AI service activation is subject to onboarding.</p><div className="mt-3 flex flex-wrap gap-3"><a href="#seo-discovery" className="text-sm font-semibold text-[#4ade80]">Compare standalone SEO</a><a href="#ai-search-visibility" className="text-sm font-semibold text-[#4ade80]">Compare AI visibility plans</a></div></div>}
-        {group.id === 'crm-automation' && <details className="mt-5 panel p-5"><summary className="cursor-pointer font-semibold">Standard integrations or custom software?</summary><p className="muted mt-3 text-sm leading-7">These packages configure and connect existing tools. Custom-built CRM systems, databases, applications and SaaS products are separately scoped under Web Applications &amp; SaaS. Software subscriptions, AI usage and messaging costs are not included.</p><a href="#web-applications" className="mt-3 inline-block text-sm font-semibold text-[#4ade80]">Explore custom software packages</a></details>}
+        {group.id === 'crm-automation' && filter !== 'CRM & WhatsApp API' && <details className="mt-5 panel p-5"><summary className="cursor-pointer font-semibold">Standard integrations or custom software?</summary><p className="muted mt-3 text-sm leading-7">These packages configure and connect existing tools. Custom-built CRM systems, databases, applications and SaaS products are separately scoped under Web Applications &amp; SaaS. Software subscriptions, AI usage and messaging costs are not included.</p><a href="#web-applications" className="mt-3 inline-block text-sm font-semibold text-[#4ade80]">Explore custom software packages</a></details>}
         {group.id === 'ai-search-visibility' && <div className="panel mt-5 p-5">
           <p className="eyebrow">AI search discovery</p>
           <h4 className="mt-2 text-xl font-bold">Be discoverable beyond traditional search.</h4>
@@ -65,7 +66,7 @@ export function PackageDetails({ group, initialPackage }: { group: PackageGroup;
           </div>
           <SocialPackageSelector />
         </div></details>}
-        {group.id === 'video-youtube' ? <ProductionPackageBrowser packages={group.packages} initialPackage={initialPackage} /> : <div className="mt-5 grid gap-4 sm:grid-cols-2">
+        {group.id === 'crm-automation' && filter === 'CRM & WhatsApp API' ? <CrmSubscriptionPlans /> : group.id === 'video-youtube' ? <ProductionPackageBrowser packages={group.packages} initialPackage={initialPackage} /> : <div className="mt-5 grid gap-4 sm:grid-cols-2">
           {visiblePackages.map((pkg) => <article key={pkg.title} className="panel flex min-w-0 flex-col p-4 sm:p-5">
             <div className="flex-1">
               <h3 className="text-lg font-bold sm:text-xl">{pkg.title}</h3>
@@ -125,6 +126,7 @@ export function PackageCatalogue() {
   const pick = (id: string, packageTitle?: string) => { setActive(id); setQuery(''); setInitialPackage(packageTitle); window.history.replaceState(null, '', '#' + id); requestAnimationFrame(()=>{if(window.matchMedia('(max-width: 1023px)').matches) document.getElementById('catalogue-results')?.scrollIntoView({block:'start'});}); };
   const group = groups.find(g => g.id === active) ?? groups[0];
   const term = query.trim().toLowerCase();
+  const subscriptionMatches = term ? crmPlans.filter(p => ['CRM, AI & automation', p.name, p.description, ...p.features].join(' ').toLowerCase().includes(term)) : [];
   const matches = term ? groups.flatMap(g => g.packages.filter(p => [g.title,p.title,p.description,...p.features].join(' ').toLowerCase().includes(term)).map(p => ({group:g,p}))) : [];
   return <section id="service-catalogue" className="container-shell scroll-mt-28 py-7 md:py-16">
     <p className="eyebrow">Explore individual services</p>
@@ -145,7 +147,7 @@ export function PackageCatalogue() {
         <div className="hidden lg:block">{families.map(f=><div key={f.title} className="mb-5 last:mb-0"><p className="mb-2 px-2 text-xs font-bold uppercase tracking-wide text-[#a4b8bd]">{f.title}</p>{f.ids.map(id=><button key={id} type="button" aria-pressed={!term && active===id} onClick={()=>pick(id)} className={`mb-1 block w-full rounded-lg px-3 py-2.5 text-left text-sm transition-colors ${!term && active===id?'bg-[#4ade80]/10 font-semibold text-[#4ade80]':'text-[#dce7e8] hover:bg-white/5'}`}>{shortNames[id]}</button>)}</div>)}</div>
       </nav>
       <div id="catalogue-results" className="min-w-0 scroll-mt-28" aria-live="polite">
-        {term ? <div><h3 className="text-xl font-bold">{matches.length} matching packages</h3><div className="mt-4 grid gap-3 sm:grid-cols-2">{matches.map(({group:g,p})=><button key={g.id+p.title} type="button" onClick={()=>pick(g.id,p.title)} className="panel p-3 text-left hover:border-[#4ade80]"><span className="block text-xs text-[#a4b8bd]">{shortNames[g.id]}</span><span className="mt-1 block font-bold">{p.title}</span><span className="mt-2 block font-semibold text-[#4ade80]">{p.price}{!p.price.startsWith('Custom')?' / '+p.unit:''}</span><span className="mt-2 block text-xs text-[#a4b8bd]">View category and full details</span></button>)}</div>{!matches.length && <p className="muted mt-4">No matches. Try another service or clear your search.</p>}</div> : <section id={group.id} className="scroll-mt-28" key={group.id}><p className="text-xs font-semibold uppercase tracking-wide text-[#4ade80]">{group.packages.length} available packages</p><h3 className="mt-2 text-xl font-extrabold md:text-3xl">{group.title}</h3><p className="muted mt-2 text-sm leading-6 md:text-base md:leading-7">{group.subtitle}</p><PackageDetails key={group.id + (initialPackage ?? '')} group={group} initialPackage={initialPackage}/></section>}
+        {term ? <div><h3 className="text-xl font-bold">{matches.length + subscriptionMatches.length} matching packages</h3><div className="mt-4 grid gap-3 sm:grid-cols-2">{subscriptionMatches.map(p=><button key={p.name} type="button" onClick={()=>pick('crm-automation',p.name)} className="panel p-3 text-left hover:border-[#4ade80]"><span className="block text-xs text-[#a4b8bd]">CRM subscription</span><span className="mt-1 block font-bold">{p.name}</span><span className="mt-2 block font-semibold text-[#4ade80]">₹{p.monthly.toLocaleString('en-IN')} / month</span><span className="mt-2 block text-xs text-[#a4b8bd]">Compare monthly and annual plans</span></button>)}{matches.map(({group:g,p})=><button key={g.id+p.title} type="button" onClick={()=>pick(g.id,p.title)} className="panel p-3 text-left hover:border-[#4ade80]"><span className="block text-xs text-[#a4b8bd]">{shortNames[g.id]}</span><span className="mt-1 block font-bold">{p.title}</span><span className="mt-2 block font-semibold text-[#4ade80]">{p.price}{!p.price.startsWith('Custom')?' / '+p.unit:''}</span><span className="mt-2 block text-xs text-[#a4b8bd]">View category and full details</span></button>)}</div>{!matches.length && !subscriptionMatches.length && <p className="muted mt-4">No matches. Try another service or clear your search.</p>}</div> : <section id={group.id} className="scroll-mt-28" key={group.id}><p className="text-xs font-semibold uppercase tracking-wide text-[#4ade80]">{group.packages.length + (group.id === 'crm-automation' ? crmPlans.length : 0)} available packages</p><h3 className="mt-2 text-xl font-extrabold md:text-3xl">{group.title}</h3><p className="muted mt-2 text-sm leading-6 md:text-base md:leading-7">{group.subtitle}</p><PackageDetails key={group.id + (initialPackage ?? '')} group={group} initialPackage={initialPackage}/></section>}
       </div>
     </div>
   </section>;
