@@ -1,0 +1,5 @@
+'use client';
+import Link from 'next/link';
+import {usePathname} from 'next/navigation';
+const links=[['/admin/dashboard','Overview'],['/admin','CRM'],['/admin/nurture','Nurture'],['/admin/onboarding','Onboarding'],['/admin/proposals','Proposals'],['/admin/projects','Projects'],['/admin/billing','Billing'],['/admin/portal','Client portal'],['/admin/reports','Reports'],['/admin/insights','Content']] as const;
+export function AgencyNavigation(){const path=usePathname();if(path==='/admin/login')return null;return <nav aria-label="Agency workspace" className="border-b border-white/10 bg-[#0b1216] print:hidden"><div className="container-shell py-4"><p className="eyebrow mb-3">Infinity Growth Tech · Agency workspace</p><div className="flex flex-wrap gap-2">{links.map(([href,label])=>{const active=path===href;return <Link key={href} href={href} aria-current={active?'page':undefined} className={active?'rounded-lg bg-[#4ade80] px-3 py-2 text-sm font-bold text-[#070a0d]':'rounded-lg border border-white/15 px-3 py-2 text-sm hover:border-[#4ade80]'}>{label}</Link>})}</div></div></nav>}

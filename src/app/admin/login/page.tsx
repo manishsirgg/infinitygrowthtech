@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: 'Staff Sign In', robots: { index: fal
 export const dynamic = 'force-dynamic';
 
 export default async function AdminLogin() {
-  if (await currentStaff()) redirect('/admin');
+  if (await currentStaff()) redirect('/admin/dashboard');
   return <section className="container-shell min-h-[68vh] py-20">
     <p className="eyebrow">Private administration</p>
     <h1 className="mt-5 text-4xl font-extrabold">Staff sign in</h1>
