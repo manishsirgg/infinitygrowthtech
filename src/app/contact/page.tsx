@@ -25,7 +25,7 @@ export default function ContactPage() {
       </a>
     </div>
     <section className="mt-6" aria-labelledby="follow-us-heading"><h2 id="follow-us-heading" className="mb-3 text-xl font-bold">Connect with us on social media</h2><SocialLinks className="flex flex-wrap gap-2" /></section>
-    <div id="enquiry" className="mt-6 max-w-2xl"><h2 className="mb-3 text-2xl font-bold">Send an enquiry</h2><ContactForm /><p className="muted mt-4 text-sm">Already working with us? <a href="/support" className="text-[#4ade80]">Visit client support</a>.</p></div>
+    <div className="panel mt-6 p-5"><h2 className="text-xl font-bold">Have detailed project requirements?</h2><p className="muted mt-2">Use our structured business discovery brief.</p><Link href="/onboarding" className="button-outline mt-3">Start your project</Link></div><div id="enquiry" className="mt-6 max-w-2xl"><h2 className="mb-3 text-2xl font-bold">Send an enquiry</h2><ContactForm /><p className="muted mt-4 text-sm">Already working with us? <a href="/support" className="text-[#4ade80]">Visit client support</a>.</p></div>
 
     <section aria-labelledby="our-offices-heading" className="mt-10 border-t border-white/10 pt-7 md:mt-20 md:pt-12">
       <p className="eyebrow">Our locations</p>
