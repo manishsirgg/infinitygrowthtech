@@ -1558,46 +1558,8 @@ export const packageGroups: PackageGroup[] = [
   {
     "id": "crm-automation",
     "title": "CRM, AI & Intelligent Automation",
-    "subtitle": "Connect existing systems, simplify workflows and support business growth",
+    "subtitle": "Compare CRM software subscriptions, optional implementation and custom business automation services.",
     "packages": [
-      {
-        "title": "CRM Starter",
-        "price": "₹9,999",
-        "unit": "one-time",
-        "description": "Organise opportunities",
-        "features": [
-          "Standard CRM account configuration",
-          "1 sales pipeline and lead capture form",
-          "Lead-source tracking",
-          "Basic team training and handover"
-        ],
-        "note": "Standard configuration of existing platforms, not custom-built software. Client-owned accounts; subscriptions, hosting, messaging, AI usage and third-party fees extra. Scope, access and acceptance criteria agreed in writing."
-      },
-      {
-        "title": "CRM Professional",
-        "price": "₹19,999+",
-        "unit": "project",
-        "description": "More structured sales operations",
-        "features": [
-          "Up to 2 sales pipelines",
-          "Up to 3 agreed lead sources",
-          "Basic dashboard and follow-up reminders",
-          "Configuration, testing and team handover"
-        ],
-        "note": "Standard configuration of existing platforms, not custom-built software. Client-owned accounts; subscriptions, hosting, messaging, AI usage and third-party fees extra. Scope, access and acceptance criteria agreed in writing."
-      },
-      {
-        "title": "CRM Care",
-        "price": "₹2,999",
-        "unit": "month",
-        "description": "Maintain your configured CRM",
-        "features": [
-          "Configuration updates and basic monitoring",
-          "Up to 2 support hours/month",
-          "Monthly support summary"
-        ],
-        "note": "Support for existing agreed setup during business hours; unused hours do not roll over. New features, major fixes, emergency support and third-party charges extra."
-      },
       {
         "title": "Lead Automation",
         "price": "₹14,999+",
@@ -1958,12 +1920,8 @@ export const serviceSubcategories: Record<string, { title: string; names: string
   ],
   "crm-automation": [
     {
-      "title": "CRM solutions",
-      "names": [
-        "CRM Starter",
-        "CRM Professional",
-        "CRM Care"
-      ]
+      "title": "CRM & WhatsApp API",
+      "names": []
     },
     {
       "title": "Business automation",
@@ -1986,7 +1944,7 @@ export const serviceSubcategories: Record<string, { title: string; names: string
       ]
     },
     {
-      "title": "Integrated suite",
+      "title": "Custom integrations",
       "names": [
         "Smart Business Automation Suite"
       ]
