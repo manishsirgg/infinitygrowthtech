@@ -84,3 +84,13 @@ main input:focus-visible, main select:focus-visible, main textarea:focus-visible
   main summary { min-height: 44px; align-content: center; cursor: pointer; }
   main [id] { scroll-margin-top: 76px; }
 }
+
+@media print {
+ body:has(.proposal-print) {background:white!important;color:#172b23!important;color-scheme:light;}
+ body:has(.proposal-print) .proposal-controls {display:none!important;}
+ .proposal-workspace,.proposal-workspace>div,.proposal-workspace>div>div {display:block!important;width:100%!important;padding:0!important;margin:0!important;}
+ .proposal-print {width:100%!important;box-shadow:none!important;padding:0!important;}
+ .proposal-print tr {break-inside:avoid;}
+ .proposal-print thead {display:table-header-group;}
+ @page {size:A4;margin:15mm;}
+}
