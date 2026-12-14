@@ -94,3 +94,13 @@ main input:focus-visible, main select:focus-visible, main textarea:focus-visible
  .proposal-print thead {display:table-header-group;}
  @page {size:A4;margin:15mm;}
 }
+
+@media print {
+ body:has(.report-workspace .report-print) {background:white!important;color:#172b23!important;color-scheme:light;}
+ .report-workspace .report-controls {display:none!important;}
+ .report-workspace,.report-workspace>div,.report-workspace>div>div {display:block!important;width:100%!important;padding:0!important;margin:0!important;}
+ .report-workspace .report-print {background:white!important;color:#172b23!important;border:0!important;padding:0!important;}
+ .report-workspace .report-print .muted,.report-workspace .report-print .eyebrow {color:#46584d!important;}
+ .report-workspace .report-print section {break-inside:auto;}
+ .report-workspace .report-print .rounded-lg {break-inside:avoid;border-color:#d2ddd5!important;}
+}
