@@ -23,7 +23,7 @@ export default async function AdminPage({ searchParams }: Props) {
   return <section className="container-shell min-h-[65vh] py-14 md:py-20">
     <div className="mb-9 flex flex-wrap items-center justify-between gap-4">
       <div><p className="eyebrow">Staff-only workspace</p><h1 className="mt-2 text-4xl font-black">Lead management</h1><p className="muted mt-3 text-sm">Signed in as {staff.email}. Showing {result.total} total enquiries in pages of {result.pageSize}.</p></div>
-      <div className="flex flex-wrap gap-3"><Link href="/admin/proposals" className="button-outline">Proposals &amp; quotations</Link><Link href="/admin/onboarding" className="button-outline">Client onboarding</Link><Link href="/admin/insights" className="button-outline">Content management</Link><AdminLogout /></div>
+      <div className="flex flex-wrap gap-3"><Link href="/admin/projects" className="button-outline">Projects</Link><Link href="/admin/proposals" className="button-outline">Proposals &amp; quotations</Link><Link href="/admin/onboarding" className="button-outline">Client onboarding</Link><Link href="/admin/insights" className="button-outline">Content management</Link><AdminLogout /></div>
     </div>
     <LeadsDashboard leads={result.leads} staffOptions={staffOptions} page={result.page} total={result.total} totalPages={result.totalPages} />
   </section>;
