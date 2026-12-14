@@ -21,11 +21,11 @@ export async function PATCH(request: NextRequest, { params }: { params: Promise<
     return NextResponse.json({ error: 'Invalid update' }, { status: 400 });
   }
   const due = input.follow_up_at;
-  if (due !== null && (typeof due !== 'string' || !/^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$/.test(due) || !Number.isFinite(Date.parse(due)) || new Date(due).toISOString() !== due)) {
+  if (due !== null && (typeof due !== 'string' || !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/.test(due) || !Number.isFinite(Date.parse(due)) || new Date(due).toISOString() !== due)) {
     return NextResponse.json({ error: 'Invalid follow-up date' }, { status: 400 });
   }
   const assignee = input.assigned_to;
-  if (assignee !== null && (typeof assignee !== 'string' || !/^[a-f\\d]{8}(-[a-f\\d]{4}){3}-[a-f\\d]{12}$/i.test(assignee))) {
+  if (assignee !== null && (typeof assignee !== 'string' || !/^[a-f\d]{8}(-[a-f\d]{4}){3}-[a-f\d]{12}$/i.test(assignee))) {
     return NextResponse.json({ error: 'Invalid assignee' }, { status: 400 });
   }
   if (typeof assignee === 'string') {
