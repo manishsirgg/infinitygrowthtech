@@ -13,7 +13,7 @@ export function AdminLoginForm() {
       const r = await fetch('/api/admin/login', { method: 'POST', headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email: values.get('email'), password: values.get('password') }) });
       if (!r.ok) throw new Error('Sign in failed. Check your credentials and staff access.');
-      window.location.assign('/admin');
+      window.location.assign('/admin/dashboard');
     } catch (err) { setError(err instanceof Error ? err.message : 'Sign in failed.'); setBusy(false); }
   }
   return <form onSubmit={submit} className="panel space-y-5 p-7">
