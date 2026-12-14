@@ -13,7 +13,7 @@ const sections = [
   {
     "title": "Information we receive",
     "paragraphs": [
-      "Our enquiry form collects your name, email address, optional phone number, service interest, project message and selected package if provided. Campaign source and UTM parameters may accompany the enquiry. Our optional project brief collects business details, project requirements, indicative budget and timeline to assess your requested engagement. Please do not submit passwords, payment card details, identity documents or other sensitive information through this form.",
+      "Our enquiry form collects your name, email address, optional phone number, service interest, project message and selected package if provided. Campaign source and UTM parameters may accompany the enquiry. For invited client portal users, we process account identifiers, project access permissions, shared project information and submitted feedback or milestone reviews to provide the contracted service. Our optional project brief collects business details, project requirements, indicative budget and timeline to assess your requested engagement. Please do not submit passwords, payment card details, identity documents or other sensitive information through this form.",
       "When you contact us directly by phone, email or WhatsApp, we receive the information you choose to provide. Website hosting and security services may process technical request information, such as IP address, browser information and diagnostic logs."
     ]
   },
