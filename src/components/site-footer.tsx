@@ -29,7 +29,7 @@ export function SiteFooter() {
       </nav>
     </div>
     <div className="container-shell mt-6 border-t border-white/10 pt-5 text-xs text-[#82969e]">
-      © {new Date().getFullYear()} Infinity Growth Tech
+      © {new Date().getFullYear()} Infinity Growth Tech (Infinity Global Advisory)
     </div>
   </footer>;
 }
