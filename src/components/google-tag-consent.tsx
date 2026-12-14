@@ -8,7 +8,7 @@ const containerId = 'GTM-TNH25GQ3';
 const preferenceKey = 'igt-analytics-consent-v1';
 type Consent = 'granted' | 'denied';
 type TagWindow = Window & { dataLayer?: unknown[]; igtTagStarted?: boolean };
-const publicPage = (path: string) => !/^\/(admin|api|_next)(\/|$)/i.test(path);
+const publicPage = (path: string) => !/^\/(admin|portal|api|_next)(\/|$)/i.test(path);
 function consentCommand(command: 'default' | 'update', choice: Consent) {
   const w = window as TagWindow;
   w.dataLayer = w.dataLayer || [];
