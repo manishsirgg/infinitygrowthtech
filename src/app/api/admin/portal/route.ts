@@ -7,9 +7,10 @@ const reply=(body:object,status=200)=>NextResponse.json(body,{status,headers:{'C
 export async function POST(request:Request){
  if(!sameOrigin(request))return reply({error:'Forbidden'},403);
  const staff=await currentStaff();if(!staff)return reply({error:'Unauthorized'},401);const cfg=getSupabaseConfig();if(!cfg||!portalEnabled())return reply({error:'Portal inactive'},503);
- try{const reader=request.body?.getReader();if(!reader)return reply({error:'Missing request'},400);let size=0,raw='';const decoder=new TextDecoder();while(true){const {done,value}=await reader.read();if(done)break;size+=value.byteLength;if(size>120000){await reader.cancel();return reply({error:'Too large'},413);}raw+=decoder.decode(value,{stream:true});}raw+=decoder.decode();const x=JSON.parse(raw);
+ try{const reader=request.body?.getReader();if(!reader)return reply({error:'Missing request'},400);let size=0,raw='';const decoder=new TextDecoder();while(true){const {done,value}=await reader.read();if(done)break;size+=value.byteLength;if(size>600000){await reader.cancel();return reply({error:'Too large'},413);}raw+=decoder.decode(value,{stream:true});}raw+=decoder.decode();const x=JSON.parse(raw);
  if(x?.action==='publish'){
- if(!validProjection(x.project))return reply({error:'Invalid client-facing project data'},400);const p=x.project;
+ const candidate:unknown=x.project;
+ if(!validProjection(candidate))return reply({error:'Invalid client-facing project data'},400);const p=candidate;
  const r=await portalFetch('igt_portal_projects?on_conflict=project_id',{method:'POST',headers:{Prefer:'resolution=merge-duplicates,return=minimal'},body:JSON.stringify({project_id:p.project_id,title:p.title,summary:p.summary,progress:p.progress,status:p.status,milestones:p.milestones.map(m=>({id:m.id,title:m.title,description:m.description,due:m.due,status:m.status,review:m.review})),updated_by:staff.id,updated_at:new Date().toISOString()})});return r.ok?reply({ok:true}):reply({error:'Unable to publish projection'},502);
  }
  if(x?.action==='membership'){
