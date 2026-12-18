@@ -58,6 +58,17 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
   .portfolio-surface { transition: background-position .3s ease; }
 }
 
+/* Portfolio carousel: horizontal touch scrolling with a subtle, visible scrollbar. */
+.portfolio-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #4ade80 #182329;
+  -webkit-overflow-scrolling: touch;
+}
+.portfolio-scroll::-webkit-scrollbar { height: 8px; }
+.portfolio-scroll::-webkit-scrollbar-track { background: #182329; border-radius: 999px; }
+.portfolio-scroll::-webkit-scrollbar-thumb { background: #4ade80; border-radius: 999px; }
+.portfolio-scroll::-webkit-scrollbar-thumb:hover { background: #83f0a7; }
+
 /* Pricing catalogue: comfortable mobile reading and touch targets. */
 @media (max-width: 639px) {
   .packages-page .container-shell { width: calc(100% - 28px); }
