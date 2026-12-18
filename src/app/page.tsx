@@ -107,19 +107,25 @@ export default function HomePage() {
             <Link href="/work" className="inline-flex items-center gap-2 font-semibold text-[#4ade80] hover:text-[#a6fac1]">View our portfolio <ArrowUpRight size={19} aria-hidden="true" /></Link>
           </div>
           <p className="muted mt-6 max-w-3xl leading-7">Explore selected client websites and our own digital ventures across pharmaceuticals, education, real estate and publishing.</p>
-          <div className="portfolio-scroll mt-6 flex snap-x snap-mandatory gap-5 overflow-x-auto overscroll-x-contain pb-4 md:mt-11" role="region" aria-label="Selected projects. Scroll horizontally to explore all projects." tabIndex={0}>
-            {portfolioProjects.map(project => (
-              <article key={project.slug} className="panel group flex w-[min(82vw,320px)] shrink-0 snap-start flex-col overflow-hidden">
-                <ProjectLogo project={project} />
-                <div className="flex flex-1 flex-col p-6">
-                  <p className="eyebrow">{project.engagement} · {project.type}</p><h3 className="mt-3 text-xl font-bold text-white">{project.name}</h3>
-                  <p className="muted mt-4 flex-1 leading-7">{project.summary}</p>
-                  <Link href={`/work/${project.slug}`} className="mt-7 inline-flex items-center gap-2 font-semibold text-[#4ade80] hover:text-[#a6fac1]">View project details <ArrowRight size={18} aria-hidden="true" /></Link>
+          <div className="portfolio-marquee mt-6 md:mt-11" role="region" aria-label="Selected projects. Automatically scrolling portfolio; pause by hovering or focusing the cards." tabIndex={0}>
+            <div className="portfolio-track">
+              {[0, 1].map(copy => (
+                <div className="portfolio-group" key={copy} aria-hidden={copy === 1} inert={copy === 1}>
+                  {portfolioProjects.map(project => (
+                    <article key={project.slug} className="panel group flex w-[min(82vw,320px)] shrink-0 flex-col overflow-hidden">
+                      <ProjectLogo project={project} />
+                      <div className="flex flex-1 flex-col p-6">
+                        <p className="eyebrow">{project.engagement} · {project.type}</p><h3 className="mt-3 text-xl font-bold text-white">{project.name}</h3>
+                        <p className="muted mt-4 flex-1 leading-7">{project.summary}</p>
+                        <Link href={`/work/${project.slug}`} tabIndex={copy === 1 ? -1 : undefined} className="mt-7 inline-flex items-center gap-2 font-semibold text-[#4ade80] hover:text-[#a6fac1]">View project details <ArrowRight size={18} aria-hidden="true" /></Link>
+                      </div>
+                    </article>
+                  ))}
                 </div>
-              </article>
-            ))}
+              ))}
+            </div>
           </div>
-          <p className="mt-2 text-xs text-[#95a8ae]">Scroll or swipe horizontally to explore every project.</p>
+          <p className="mt-2 text-xs text-[#95a8ae]">Projects move automatically. Hover or focus the cards to pause and explore.</p>
         </div>
       </section>
 
