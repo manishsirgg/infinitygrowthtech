@@ -107,9 +107,9 @@ export default function HomePage() {
             <Link href="/work" className="inline-flex items-center gap-2 font-semibold text-[#4ade80] hover:text-[#a6fac1]">View our portfolio <ArrowUpRight size={19} aria-hidden="true" /></Link>
           </div>
           <p className="muted mt-6 max-w-3xl leading-7">Explore selected client websites and our own digital ventures across pharmaceuticals, education, real estate and publishing.</p>
-          <div className="mt-6 md:mt-11 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+          <div className="portfolio-scroll mt-6 flex snap-x snap-mandatory gap-5 overflow-x-auto overscroll-x-contain pb-4 md:mt-11" role="region" aria-label="Selected projects. Scroll horizontally to explore all projects." tabIndex={0}>
             {portfolioProjects.map(project => (
-              <article key={project.slug} className="panel group flex flex-col overflow-hidden">
+              <article key={project.slug} className="panel group flex w-[min(82vw,320px)] shrink-0 snap-start flex-col overflow-hidden">
                 <ProjectLogo project={project} />
                 <div className="flex flex-1 flex-col p-6">
                   <p className="eyebrow">{project.engagement} · {project.type}</p><h3 className="mt-3 text-xl font-bold text-white">{project.name}</h3>
@@ -119,7 +119,7 @@ export default function HomePage() {
               </article>
             ))}
           </div>
-          <p className="mt-5 text-xs text-[#95a8ae]">Each project detail page links to its live website.</p>
+          <p className="mt-2 text-xs text-[#95a8ae]">Scroll or swipe horizontally to explore every project.</p>
         </div>
       </section>
 
@@ -156,7 +156,7 @@ export default function HomePage() {
               <div key={step.number} className="border-t border-[#40515a] pt-7"><span className="eyebrow">{step.number}</span><h3 className="mt-6 text-2xl font-bold">{step.name}</h3><p className="muted mt-4 max-w-sm leading-7">{step.description}</p></div>
             ))}
           </div>
-          <div className="mt-10 flex flex-wrap items-center gap-3 text-sm text-[#b7c7cb]"><Check size={18} className="text-[#4ade80]"/><span>Defined deliverables</span><span aria-hidden="true">·</span><Check size={18} className="text-[#4ade80]"/><span>Reviewable milestones</span><span aria-hidden="true">·</span><Check size={18} className="text-[#4ade80]"/><span>Practical handover</span></div>
+          <div className="mt-10 flex flex-wrap items-center gap-3 text-sm text-[#b7c7cb]"><Check size={18} className="text-[#4ade80}"/><span>Defined deliverables</span><span aria-hidden="true">·</span><Check size={18} className="text-[#4ade80}"/><span>Reviewable milestones</span><span aria-hidden="true">·</span><Check size={18} className="text-[#4ade80}"/><span>Practical handover</span></div>
         </div>
       </section>
 
