@@ -96,6 +96,13 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="container-shell py-8 md:py-12">
+        <div className="panel grid gap-6 p-6 md:grid-cols-[1fr_auto] md:items-center md:p-9">
+          <div><p className="eyebrow">Enterprise software &amp; business systems</p><h2 className="mt-3 max-w-3xl text-2xl font-bold md:text-3xl">One technology partner for your day-to-day operations.</h2><p className="muted mt-3 max-w-3xl leading-7">Explore management platforms for schools, colleges, gyms, HR teams, e-commerce businesses, hotels, diagnostic centres and financial organisations.</p></div>
+          <Link href="/enterprise-software" className="button-primary shrink-0">Explore enterprise software <ArrowUpRight size={17} aria-hidden="true"/></Link>
+        </div>
+      </section>
+
       <section className="container-shell pb-10 md:pb-16">
         <div className="panel flex flex-col items-start justify-between gap-5 p-6 md:flex-row md:items-center md:p-9"><div><p className="eyebrow">Infinity Business Podcast</p><h2 className="mt-3 text-2xl font-bold md:text-3xl">Your story. Your expertise. Your voice.</h2><p className="muted mt-3 max-w-2xl leading-7">Apply for a hosted business interview and explore paid guest content packages for entrepreneurs, professionals and industry experts.</p></div><Link href="/podcast" className="button-primary shrink-0">Explore the podcast <ArrowUpRight size={18} aria-hidden="true"/></Link></div>
       </section>
