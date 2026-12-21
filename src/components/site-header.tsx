@@ -17,6 +17,7 @@ const links = [
   { href: '/about', label: 'About' },
   { href: '/contact', label: 'Contact' },
 ] as const;
+type NavLink = (typeof links)[number];
 
 export function SiteHeader() {
   const pathname = usePathname();
@@ -39,7 +40,7 @@ export function SiteHeader() {
   const navClass = (href: string) =>
     active(href) ? 'text-[#4ade80]' : 'text-[#c0ccd1] hover:text-white';
 
-  const dropdown = (label: string, items: typeof links) => (
+  const dropdown = (label: string, items: readonly NavLink[]) => (
     <details className="group relative">
       <summary className="flex cursor-pointer list-none items-center gap-1.5 whitespace-nowrap py-3 text-sm font-medium text-[#c0ccd1] transition hover:text-white [&::-webkit-details-marker]:hidden">
         {label}
