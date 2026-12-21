@@ -7,7 +7,7 @@ export const metadata = pageMetadata('/', 'Digital Marketing, Web Development & 
 import { ProjectLogo } from '@/components/project-logo';
 import {
   ArrowRight, ArrowUpRight, BookOpenText, Building2, Check, ChevronRight,
-  Code2, GraduationCap, Layers3, Megaphone, Workflow,
+  Code2, GraduationCap, Hospital, Hotel, Layers3, Megaphone, Workflow,
 } from 'lucide-react';
 import { serviceCatalog, portfolioProjects } from '@/lib/content';
 
@@ -22,6 +22,8 @@ const industries = [
   { title: 'Real Estate', description: 'Property discovery experiences, enquiry capture and business websites.', Icon: Building2 },
   { title: 'Professional Services', description: 'Credible online presence, lead journeys and operational workflows.', Icon: Layers3 },
   { title: 'Marketplace Sellers', description: 'Amazon and Flipkart seller onboarding, listings and ongoing account care.', Icon: Building2 },
+  { title: 'Hospitality', description: 'Hotel websites, booking journeys, guest communication and hotel management systems.', Icon: Hotel },
+  { title: 'Healthcare', description: 'Digital presence and operational platforms for clinics, hospitals, pathology labs and radiology centres.', Icon: Hospital },
 ] as const;
 
 const steps = [
