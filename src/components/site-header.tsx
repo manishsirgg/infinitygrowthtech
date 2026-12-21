@@ -8,6 +8,7 @@ import { ArrowUpRight, Menu, X } from 'lucide-react';
 const links = [
   { href: '/', label: 'Home' },
   { href: '/services', label: 'Services' },
+  { href: '/enterprise-software', label: 'Enterprise Software' },
   { href: '/packages', label: 'Packages & Pricing' },
   { href: '/industries', label: 'Industries' },
   { href: '/work', label: 'Our work' },
