@@ -141,6 +141,92 @@ export const packageGroups: PackageGroup[] = [
     ]
   },
   {
+    "id": "social-setup",
+    "title": "One-Time Social Media Setup & Optimisation",
+    "subtitle": "Build a complete, credible and discoverable brand presence across the platforms your customers use. One-time setup and optimisation fees; ongoing content and account management are quoted separately.",
+    "packages": [
+      {
+        "title": "Meta Business Setup & Optimisation",
+        "price": "₹4,999",
+        "unit": "one-time",
+        "description": "Professional setup and optimisation for Facebook and Instagram.",
+        "features": [
+          "Facebook Business Page setup or optimisation",
+          "Instagram Professional Account setup or optimisation",
+          "Profile image, cover visual and brand alignment",
+          "Bio, business description, category and CTA optimisation",
+          "Contact details, website and WhatsApp integration",
+          "Instagram highlights structure and basic branded covers",
+          "Meta Business Suite connection and basic configuration"
+        ],
+        "note": "Client must retain ownership and provide required account access. Ad campaigns, ad spend, content calendars and ongoing management are not included."
+      },
+      {
+        "title": "LinkedIn Company Presence Setup",
+        "price": "₹7,999",
+        "unit": "one-time",
+        "description": "Establish a polished company presence and communicate a clear professional value proposition.",
+        "features": [
+          "LinkedIn Company Page creation or optimisation",
+          "Company logo and cover/banner branding",
+          "Company overview, tagline and business description",
+          "Industry, services, specialties and relevant keywords",
+          "Website, contact details and CTA configuration",
+          "Page completeness and discoverability optimisation",
+          "Initial content and positioning recommendations"
+        ],
+        "note": "Includes one company page. Personal profile optimisation, ongoing publishing, employee advocacy and LinkedIn Ads are separate services."
+      },
+      {
+        "title": "YouTube Channel Setup & SEO",
+        "price": "₹8,999",
+        "unit": "one-time",
+        "description": "Create a professionally branded channel with a strong foundation for content discovery.",
+        "features": [
+          "Channel creation or existing channel optimisation",
+          "Profile image and channel banner branding",
+          "Channel name, handle and About section optimisation",
+          "Channel keyword research and SEO configuration",
+          "Playlist organisation and channel layout",
+          "Upload defaults and basic publishing settings",
+          "SEO optimisation for up to 5 existing or supplied videos"
+        ],
+        "note": "Video production, editing, thumbnails beyond the agreed setup scope and ongoing channel management are separate services. Platform eligibility and search rankings are not guaranteed."
+      },
+      {
+        "title": "Google Business Profile Setup & Optimisation",
+        "price": "₹6,999",
+        "unit": "one-time",
+        "description": "Strengthen local business information and improve the quality and completeness of your Google presence.",
+        "features": [
+          "New profile setup or existing profile audit and optimisation",
+          "Business name, primary and secondary category configuration",
+          "Business description and service listing optimisation",
+          "Address or service-area and operating-hours configuration",
+          "Phone, website, appointment and contact links",
+          "Logo, cover and supplied business photo upload",
+          "Initial local keyword and profile completeness optimisation"
+        ],
+        "note": "Google verification and approval remain subject to Google's policies. Ranking, reviews and profile reinstatement are not guaranteed; ongoing posts and review management are separate."
+      },
+      {
+        "title": "Complete Digital Presence Setup",
+        "price": "₹19,999",
+        "unit": "one-time",
+        "description": "A coordinated setup across Meta, LinkedIn, YouTube and Google Business Profile.",
+        "features": [
+          "Meta Business Setup & Optimisation",
+          "LinkedIn Company Presence Setup",
+          "YouTube Channel Setup & SEO",
+          "Google Business Profile Setup & Optimisation",
+          "Consistent brand information and visual identity across platforms",
+          "Consolidated setup handover and recommendations"
+        ],
+        "note": "Bundle price for the four listed setup services. Client supplies accurate business information and required assets; platform verification and approvals remain subject to each platform's policies. Ongoing management, content production and advertising are excluded."
+      }
+    ]
+  },
+  {
     "id": "linkedin-marketing",
     "title": "LinkedIn Marketing & Management",
     "subtitle": "Thought leadership, professional credibility and B2B visibility",
