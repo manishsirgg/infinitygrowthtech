@@ -10,13 +10,13 @@ import { CrmSubscriptionPlans, crmPlans } from '@/components/crm-subscription-pl
 import { ProductionPackageBrowser } from '@/components/production-package-browser';
 
 const families = [
-  { title: 'Social media & content', ids: ['social-media','linkedin-marketing','youtube-marketing','combined-social','video-youtube','podcast-guest'] },
+  { title: 'Social media & content', ids: ['social-media','social-setup','linkedin-marketing','youtube-marketing','combined-social','video-youtube','podcast-guest'] },
   { title: 'Advertising & discovery', ids: ['paid-advertising','seo-discovery','ai-search-visibility','unified-search','customer-communication'] },
   { title: 'Websites & technology', ids: ['web-development','ecommerce-development','web-applications','website-care','crm-automation'] },
   { title: 'Commerce & brand', ids: ['marketplaces','branding-growth'] },
 ];
 const shortNames: Record<string,string> = {
-  'social-media':'Instagram & Facebook', 'linkedin-marketing':'LinkedIn', 'youtube-marketing':'YouTube',
+  'social-media':'Instagram & Facebook', 'social-setup':'One-time social setup', 'linkedin-marketing':'LinkedIn', 'youtube-marketing':'YouTube',
   'podcast-guest':'Podcast guest packages', 'combined-social':'Combined social plans', 'video-youtube':'Content & media production',
   'paid-advertising':'Paid advertising', 'seo-discovery':'SEO & Google Maps', 'ai-search-visibility':'AI Search (AEO & GEO)', 'unified-search':'Unified SEO + AEO/GEO', 'customer-communication':'Customer engagement',
   'web-development':'Business websites', 'ecommerce-development':'E-commerce websites', 'web-applications':'Web apps & SaaS',
