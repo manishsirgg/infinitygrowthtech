@@ -13,14 +13,14 @@ const families = [
   { title: 'Social media & content', ids: ['social-media','social-setup','linkedin-marketing','youtube-marketing','combined-social','video-youtube','podcast-guest'] },
   { title: 'Advertising & discovery', ids: ['paid-advertising','seo-discovery','ai-search-visibility','unified-search','customer-communication'] },
   { title: 'Websites & technology', ids: ['web-development','ecommerce-development','web-applications','website-care','crm-automation'] },
-  { title: 'Commerce & brand', ids: ['marketplaces','branding-growth'] },
+  { title: 'Commerce & brand', ids: ['marketplaces','digital-signage','branding-growth'] },
 ];
 const shortNames: Record<string,string> = {
   'social-media':'Instagram & Facebook', 'social-setup':'One-time social setup', 'linkedin-marketing':'LinkedIn', 'youtube-marketing':'YouTube',
   'podcast-guest':'Podcast guest packages', 'combined-social':'Combined social plans', 'video-youtube':'Content & media production',
   'paid-advertising':'Paid advertising', 'seo-discovery':'SEO & Google Maps', 'ai-search-visibility':'AI Search (AEO & GEO)', 'unified-search':'Unified SEO + AEO/GEO', 'customer-communication':'Customer engagement',
   'web-development':'Business websites', 'ecommerce-development':'E-commerce websites', 'web-applications':'Web apps & SaaS',
-  'website-care':'Website & app care', 'crm-automation':'CRM, AI & automation', 'marketplaces':'Amazon & Flipkart', 'branding-growth':'Branding & identity'
+  'website-care':'Website & app care', 'crm-automation':'CRM, AI & automation', 'marketplaces':'Amazon & Flipkart', 'digital-signage':'Digital signage', 'branding-growth':'Branding & identity'
 };
 
 const platformStrategies = [
