@@ -2,6 +2,7 @@ import { podcastGroup } from '@/lib/podcast';
 
 export type ServicePackage = {
   title: string; price: string; unit: string; description: string;
+  annualPrice?: string; annualUnit?: string;
   features: string[]; note: string;
 };
 export type PackageGroup = {
@@ -1801,6 +1802,8 @@ export const packageGroups: PackageGroup[] = [
         "title": "IGT Screen Manage",
         "price": "₹1,999",
         "unit": "outlet / month",
+        "annualPrice": "₹19,999",
+        "annualUnit": "outlet / year",
         "description": "Managed screen content for businesses that want regular updates, up to 3 screens.",
         "features": ["Content upload and publishing assistance", "Playlist management and scheduling", "Up to 2 static promotional creatives each month", "Promotional updates using client-provided information and assets", "Standard remote support"],
         "note": "ScreenZap Professional software, if required, is charged separately."
@@ -1809,6 +1812,8 @@ export const packageGroups: PackageGroup[] = [
         "title": "IGT Screen Marketing",
         "price": "₹3,999",
         "unit": "outlet / month",
+        "annualPrice": "₹39,999",
+        "annualUnit": "outlet / year",
         "description": "A more active promotional presence across up to 5 screens.",
         "features": ["Everything in Screen Manage", "Up to 6 static promotional creatives monthly", "Up to 2 short animated promotional creatives monthly", "Monthly promotional content calendar", "Scheduling and publishing of approved campaigns", "Seasonal and festival campaign planning", "Priority remote support"],
         "note": "Creative duration, formats, revisions and content inputs are agreed during onboarding."
