@@ -1785,6 +1785,45 @@ export const packageGroups: PackageGroup[] = [
     ]
   },
   {
+    "id": "digital-signage",
+    "title": "Digital Signage & In-Store Marketing",
+    "subtitle": "Turn compatible TVs and digital displays into managed channels for menus, product promotions, offers, announcements and customer information. Hardware and software licensing are quoted separately unless explicitly included.",
+    "packages": [
+      {
+        "title": "IGT Screen Launch",
+        "price": "₹2,499",
+        "unit": "one-time",
+        "description": "Guided setup for businesses that want to manage their own screen content.",
+        "features": ["Account onboarding and compatible screen configuration for up to 2 screens", "Initial playlist setup", "Upload of client-provided images and videos", "Basic handover and remote-use guidance"],
+        "note": "Software licence, hardware and on-site installation are not included."
+      },
+      {
+        "title": "IGT Screen Manage",
+        "price": "₹1,999",
+        "unit": "outlet / month",
+        "description": "Managed screen content for businesses that want regular updates, up to 3 screens.",
+        "features": ["Content upload and publishing assistance", "Playlist management and scheduling", "Up to 2 static promotional creatives each month", "Promotional updates using client-provided information and assets", "Standard remote support"],
+        "note": "ScreenZap Professional software, if required, is charged separately."
+      },
+      {
+        "title": "IGT Screen Marketing",
+        "price": "₹3,999",
+        "unit": "outlet / month",
+        "description": "A more active promotional presence across up to 5 screens.",
+        "features": ["Everything in Screen Manage", "Up to 6 static promotional creatives monthly", "Up to 2 short animated promotional creatives monthly", "Monthly promotional content calendar", "Scheduling and publishing of approved campaigns", "Seasonal and festival campaign planning", "Priority remote support"],
+        "note": "Creative duration, formats, revisions and content inputs are agreed during onboarding."
+      },
+      {
+        "title": "IGT Enterprise",
+        "price": "Custom pricing",
+        "unit": "agreement",
+        "description": "Multi-location digital signage for franchises, chains and organisations.",
+        "features": ["Centralised management across outlets", "Location-specific content and campaign scheduling", "Central brand messaging with local promotions", "Screen groups and outlet-wise content distribution", "Custom creative production and deployment", "Hardware and installation coordination", "Dedicated account coordination and agreed support"],
+        "note": "Volume licences, white-label access, integrations and SLAs are subject to provider agreement."
+      }
+    ]
+  },
+  {
     "id": "branding-growth",
     "title": "Branding & Visual Identity",
     "subtitle": "Build a distinctive and consistent brand",
