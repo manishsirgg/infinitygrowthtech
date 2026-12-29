@@ -12,17 +12,17 @@ export const metadata: Metadata = {
   title: { default: 'Infinity Growth Tech | Digital Marketing, Web Development & AI', template: '%s | Infinity Growth Tech' },
   description: site.description,
   applicationName: site.name,
-  openGraph: { type: 'website', siteName: site.name, title: 'Infinity Growth Tech | Digital Growth, AI & Technology Solutions', description: site.description, url: '/', images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'Infinity Growth Tech logo' }] },
+  openGraph: { type: 'website', siteName: site.name, title: 'Infinity Growth Tech | Digital Growth, AI & Technology Solutions', description: site.description, url: '/', images: [{ url: '/opengraph-image', width: 1200, height: 1200, alt: 'Infinity Growth Tech square brand mark' }] },
   icons: {
     icon: [{ url: '/brand-mark.svg', type: 'image/svg+xml', sizes: 'any' }],
     shortcut: '/brand-mark.svg',
     apple: '/apple-icon',
   },
   twitter: {
-    card: 'summary_large_image',
+    card: 'summary',
     title: 'Infinity Growth Tech | Digital Growth, AI & Technology Solutions',
     description: site.description,
-    images: [{ url: '/opengraph-image', alt: 'Infinity Growth Tech logo' }],
+    images: [{ url: '/opengraph-image', alt: 'Infinity Growth Tech square brand mark' }],
   },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 } },
 };
