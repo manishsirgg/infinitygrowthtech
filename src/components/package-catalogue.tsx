@@ -72,6 +72,10 @@ export function PackageDetails({ group, initialPackage }: { group: PackageGroup;
               <h3 className="text-lg font-bold sm:text-xl">{pkg.title}</h3>
               <p className="mt-2 text-sm text-[#b3c6c8]">{pkg.description}</p>
               <p className="mt-3 break-words text-2xl font-black text-[#4ade80]">{pkg.price}{!pkg.price.startsWith("Custom") && <span className="ml-2 text-sm font-medium text-[#b4c5c9]">/ {pkg.unit}</span>}</p>
+              {pkg.annualPrice && <div className="mt-2 rounded-lg border border-[#4ade80]/25 bg-[#4ade80]/5 px-3 py-2">
+                <p className="text-sm font-bold text-[#4ade80]">Annual: {pkg.annualPrice} <span className="font-medium text-[#b4c5c9]">/ {pkg.annualUnit}</span></p>
+                <p className="mt-1 text-xs text-[#b4c5c9]">Prepaid yearly billing — save {pkg.title === 'IGT Screen Manage' ? '₹3,989' : '₹7,989'} compared with 12 monthly payments.</p>
+              </div>}
               <details className="mt-3 border-t border-white/10 pt-2 lg:hidden" open={initialPackage === pkg.title ? true : undefined}><summary className="cursor-pointer py-2 text-sm font-semibold text-[#dce7e8]">View deliverables &amp; scope</summary>              <ul className="mt-2 space-y-2">
                 {pkg.features.map(feature=><li key={feature} className="flex items-start gap-2 text-sm leading-6 text-[#dce7e8]"><CheckCircle2 size={17} className="mt-1 shrink-0 text-[#4ade80]" aria-hidden="true"/><span>{feature}</span></li>)}
               </ul><p className="mt-3 text-sm leading-6 text-[#a4b8bd]">{pkg.note}</p></details>
