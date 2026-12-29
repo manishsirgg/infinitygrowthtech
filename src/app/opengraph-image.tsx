@@ -3,7 +3,7 @@ import { brandMarkDataUri } from '@/lib/brand-mark';
 
 export const runtime = 'edge';
 export const alt = 'Infinity Growth Tech logo';
-export const size = { width: 1200, height: 630 };
+export const size = { width: 1200, height: 1200 };
 export const contentType = 'image/png';
 
 export default function OpenGraphImage() {
